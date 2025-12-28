@@ -1,0 +1,810 @@
+backend-1  | INFO:     Started server process [1]
+backend-1  | INFO:     Waiting for application startup.
+backend-1  | 2025-12-24 13:14:04,183 INFO sqlalchemy.engine.Engine select pg_catalog.version()
+backend-1  | 2025-12-24 13:14:04,184 INFO sqlalchemy.engine.Engine [raw sql] {}
+backend-1  | 2025-12-24 13:14:04,185 INFO sqlalchemy.engine.Engine select current_schema()
+backend-1  | 2025-12-24 13:14:04,185 INFO sqlalchemy.engine.Engine [raw sql] {}
+backend-1  | 2025-12-24 13:14:04,186 INFO sqlalchemy.engine.Engine show standard_conforming_strings
+backend-1  | 2025-12-24 13:14:04,186 INFO sqlalchemy.engine.Engine [raw sql] {}
+backend-1  | 2025-12-24 13:14:04,187 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 13:14:04,191 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,191 INFO sqlalchemy.engine.Engine [generated in 0.00022s] {'table_name': 'org', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,194 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,194 INFO sqlalchemy.engine.Engine [cached since 0.003675s ago] {'table_name': 'user', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,195 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,195 INFO sqlalchemy.engine.Engine [cached since 0.004459s ago] {'table_name': 'unionairport', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,196 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,196 INFO sqlalchemy.engine.Engine [cached since 0.005185s ago] {'table_name': 'counterparty', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,196 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,196 INFO sqlalchemy.engine.Engine [cached since 0.005803s ago] {'table_name': 'doc', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,197 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,197 INFO sqlalchemy.engine.Engine [cached since 0.006344s ago] {'table_name': 'docextraction', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,197 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,198 INFO sqlalchemy.engine.Engine [cached since 0.007071s ago] {'table_name': 'fueldelivery', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,198 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,198 INFO sqlalchemy.engine.Engine [cached since 0.007647s ago] {'table_name': 'safcertificate', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,199 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,199 INFO sqlalchemy.engine.Engine [cached since 0.008321s ago] {'table_name': 'reportingperiod', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,199 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,199 INFO sqlalchemy.engine.Engine [cached since 0.009016s ago] {'table_name': 'compliancerun', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,200 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,200 INFO sqlalchemy.engine.Engine [cached since 0.009556s ago] {'table_name': 'compliancecheck', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,201 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,201 INFO sqlalchemy.engine.Engine [cached since 0.01022s ago] {'table_name': 'exceptionticket', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,201 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,201 INFO sqlalchemy.engine.Engine [cached since 0.01083s ago] {'table_name': 'auditlog', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,203 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_type.typname 
+backend-1  | FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+backend-1  | WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,203 INFO sqlalchemy.engine.Engine [generated in 0.00020s] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,205 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_type.typname 
+backend-1  | FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+backend-1  | WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,205 INFO sqlalchemy.engine.Engine [cached since 0.002033s ago] {'typname_1': 'doctype', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,206 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_type.typname 
+backend-1  | FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+backend-1  | WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,207 INFO sqlalchemy.engine.Engine [cached since 0.003296s ago] {'typname_1': 'extractionstatus', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,208 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_type.typname 
+backend-1  | FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+backend-1  | WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,208 INFO sqlalchemy.engine.Engine [cached since 0.004445s ago] {'typname_1': 'deliverystatus', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,210 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_type.typname 
+backend-1  | FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+backend-1  | WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:04,210 INFO sqlalchemy.engine.Engine [cached since 0.006782s ago] {'typname_1': 'checkseverity', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:04,211 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | [MOCK_AI] Backend running in MOCK AI mode - no external LLM calls
+backend-1  | INFO:     Application startup complete.
+backend-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+backend-1  | INFO:     127.0.0.1:55306 - "GET /health HTTP/1.1" 200 OK
+backend-1  | --- STARTING DB RESET ---
+backend-1  | Postgres detected at postgresql://refueleu:***@postgres:5432/refueleu. Dropping tables...
+backend-1  | 2025-12-24 13:14:12,251 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 13:14:12,254 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,254 INFO sqlalchemy.engine.Engine [cached since 8.063s ago] {'table_name': 'org', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,261 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,261 INFO sqlalchemy.engine.Engine [cached since 8.071s ago] {'table_name': 'user', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,262 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,262 INFO sqlalchemy.engine.Engine [cached since 8.071s ago] {'table_name': 'unionairport', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,263 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,263 INFO sqlalchemy.engine.Engine [cached since 8.072s ago] {'table_name': 'counterparty', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,264 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,264 INFO sqlalchemy.engine.Engine [cached since 8.073s ago] {'table_name': 'doc', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,264 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,264 INFO sqlalchemy.engine.Engine [cached since 8.074s ago] {'table_name': 'docextraction', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,265 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,265 INFO sqlalchemy.engine.Engine [cached since 8.074s ago] {'table_name': 'fueldelivery', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,266 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,266 INFO sqlalchemy.engine.Engine [cached since 8.075s ago] {'table_name': 'safcertificate', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,266 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,266 INFO sqlalchemy.engine.Engine [cached since 8.076s ago] {'table_name': 'reportingperiod', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,267 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,267 INFO sqlalchemy.engine.Engine [cached since 8.076s ago] {'table_name': 'compliancerun', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,267 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,267 INFO sqlalchemy.engine.Engine [cached since 8.077s ago] {'table_name': 'compliancecheck', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,268 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,268 INFO sqlalchemy.engine.Engine [cached since 8.077s ago] {'table_name': 'exceptionticket', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,268 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,268 INFO sqlalchemy.engine.Engine [cached since 8.078s ago] {'table_name': 'auditlog', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,273 INFO sqlalchemy.engine.Engine 
+backend-1  | DROP TABLE compliancecheck
+backend-1  | 2025-12-24 13:14:12,273 INFO sqlalchemy.engine.Engine [no key 0.00030s] {}
+backend-1  | 2025-12-24 13:14:12,281 INFO sqlalchemy.engine.Engine 
+backend-1  | DROP TABLE safcertificate
+backend-1  | 2025-12-24 13:14:12,282 INFO sqlalchemy.engine.Engine [no key 0.00078s] {}
+backend-1  | 2025-12-24 13:14:12,291 INFO sqlalchemy.engine.Engine 
+backend-1  | DROP TABLE docextraction
+backend-1  | 2025-12-24 13:14:12,291 INFO sqlalchemy.engine.Engine [no key 0.00015s] {}
+backend-1  | 2025-12-24 13:14:12,297 INFO sqlalchemy.engine.Engine 
+backend-1  | DROP TABLE auditlog
+backend-1  | 2025-12-24 13:14:12,298 INFO sqlalchemy.engine.Engine [no key 0.00014s] {}
+backend-1  | 2025-12-24 13:14:12,301 INFO sqlalchemy.engine.Engine 
+backend-1  | DROP TABLE exceptionticket
+backend-1  | 2025-12-24 13:14:12,301 INFO sqlalchemy.engine.Engine [no key 0.00013s] {}
+backend-1  | 2025-12-24 13:14:12,305 INFO sqlalchemy.engine.Engine 
+backend-1  | DROP TABLE compliancerun
+backend-1  | 2025-12-24 13:14:12,305 INFO sqlalchemy.engine.Engine [no key 0.00008s] {}
+backend-1  | 2025-12-24 13:14:12,307 INFO sqlalchemy.engine.Engine 
+backend-1  | DROP TABLE fueldelivery
+backend-1  | 2025-12-24 13:14:12,307 INFO sqlalchemy.engine.Engine [no key 0.00007s] {}
+backend-1  | 2025-12-24 13:14:12,313 INFO sqlalchemy.engine.Engine 
+backend-1  | DROP TABLE doc
+backend-1  | 2025-12-24 13:14:12,313 INFO sqlalchemy.engine.Engine [no key 0.00009s] {}
+backend-1  | 2025-12-24 13:14:12,317 INFO sqlalchemy.engine.Engine 
+backend-1  | DROP TABLE reportingperiod
+backend-1  | 2025-12-24 13:14:12,317 INFO sqlalchemy.engine.Engine [no key 0.00006s] {}
+backend-1  | 2025-12-24 13:14:12,318 INFO sqlalchemy.engine.Engine 
+backend-1  | DROP TABLE counterparty
+backend-1  | 2025-12-24 13:14:12,318 INFO sqlalchemy.engine.Engine [no key 0.00007s] {}
+backend-1  | 2025-12-24 13:14:12,320 INFO sqlalchemy.engine.Engine 
+backend-1  | DROP TABLE "user"
+backend-1  | 2025-12-24 13:14:12,320 INFO sqlalchemy.engine.Engine [no key 0.00007s] {}
+backend-1  | 2025-12-24 13:14:12,322 INFO sqlalchemy.engine.Engine 
+backend-1  | DROP TABLE unionairport
+backend-1  | 2025-12-24 13:14:12,322 INFO sqlalchemy.engine.Engine [no key 0.00006s] {}
+backend-1  | 2025-12-24 13:14:12,324 INFO sqlalchemy.engine.Engine 
+backend-1  | DROP TABLE org
+backend-1  | 2025-12-24 13:14:12,324 INFO sqlalchemy.engine.Engine [no key 0.00006s] {}
+backend-1  | 2025-12-24 13:14:12,327 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_type.typname 
+backend-1  | FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+backend-1  | WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,327 INFO sqlalchemy.engine.Engine [cached since 8.124s ago] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,329 INFO sqlalchemy.engine.Engine DROP TYPE userrole
+backend-1  | 2025-12-24 13:14:12,329 INFO sqlalchemy.engine.Engine [no key 0.00008s] {}
+backend-1  | 2025-12-24 13:14:12,329 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_type.typname 
+backend-1  | FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+backend-1  | WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,330 INFO sqlalchemy.engine.Engine [cached since 8.126s ago] {'typname_1': 'doctype', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,330 INFO sqlalchemy.engine.Engine DROP TYPE doctype
+backend-1  | 2025-12-24 13:14:12,330 INFO sqlalchemy.engine.Engine [no key 0.00006s] {}
+backend-1  | 2025-12-24 13:14:12,331 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_type.typname 
+backend-1  | FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+backend-1  | WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,331 INFO sqlalchemy.engine.Engine [cached since 8.128s ago] {'typname_1': 'extractionstatus', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,331 INFO sqlalchemy.engine.Engine DROP TYPE extractionstatus
+backend-1  | 2025-12-24 13:14:12,332 INFO sqlalchemy.engine.Engine [no key 0.00007s] {}
+backend-1  | 2025-12-24 13:14:12,332 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_type.typname 
+backend-1  | FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+backend-1  | WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,332 INFO sqlalchemy.engine.Engine [cached since 8.129s ago] {'typname_1': 'deliverystatus', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,333 INFO sqlalchemy.engine.Engine DROP TYPE deliverystatus
+backend-1  | 2025-12-24 13:14:12,333 INFO sqlalchemy.engine.Engine [no key 0.00004s] {}
+backend-1  | 2025-12-24 13:14:12,333 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_type.typname 
+backend-1  | FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+backend-1  | WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,333 INFO sqlalchemy.engine.Engine [cached since 8.13s ago] {'typname_1': 'checkseverity', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,334 INFO sqlalchemy.engine.Engine DROP TYPE checkseverity
+backend-1  | 2025-12-24 13:14:12,334 INFO sqlalchemy.engine.Engine [no key 0.00005s] {}
+backend-1  | 2025-12-24 13:14:12,334 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | 2025-12-24 13:14:12,344 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 13:14:12,344 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,344 INFO sqlalchemy.engine.Engine [cached since 8.153s ago] {'table_name': 'org', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,345 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,345 INFO sqlalchemy.engine.Engine [cached since 8.155s ago] {'table_name': 'user', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,346 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,346 INFO sqlalchemy.engine.Engine [cached since 8.155s ago] {'table_name': 'unionairport', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,347 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,347 INFO sqlalchemy.engine.Engine [cached since 8.156s ago] {'table_name': 'counterparty', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,347 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,347 INFO sqlalchemy.engine.Engine [cached since 8.157s ago] {'table_name': 'doc', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,348 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,348 INFO sqlalchemy.engine.Engine [cached since 8.157s ago] {'table_name': 'docextraction', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,348 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,348 INFO sqlalchemy.engine.Engine [cached since 8.158s ago] {'table_name': 'fueldelivery', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,348 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,348 INFO sqlalchemy.engine.Engine [cached since 8.158s ago] {'table_name': 'safcertificate', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,349 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,349 INFO sqlalchemy.engine.Engine [cached since 8.159s ago] {'table_name': 'reportingperiod', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,349 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,349 INFO sqlalchemy.engine.Engine [cached since 8.159s ago] {'table_name': 'compliancerun', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,350 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,350 INFO sqlalchemy.engine.Engine [cached since 8.159s ago] {'table_name': 'compliancecheck', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,350 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,350 INFO sqlalchemy.engine.Engine [cached since 8.16s ago] {'table_name': 'exceptionticket', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,351 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_class.relname 
+backend-1  | FROM pg_catalog.pg_class JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_class.relnamespace 
+backend-1  | WHERE pg_catalog.pg_class.relname = %(table_name)s AND pg_catalog.pg_class.relkind = ANY (ARRAY[%(param_1)s, %(param_2)s, %(param_3)s, %(param_4)s, %(param_5)s]) AND pg_catalog.pg_table_is_visible(pg_catalog.pg_class.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,351 INFO sqlalchemy.engine.Engine [cached since 8.16s ago] {'table_name': 'auditlog', 'param_1': 'r', 'param_2': 'p', 'param_3': 'f', 'param_4': 'v', 'param_5': 'm', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,352 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_type.typname 
+backend-1  | FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+backend-1  | WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,352 INFO sqlalchemy.engine.Engine [cached since 8.148s ago] {'typname_1': 'userrole', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,353 INFO sqlalchemy.engine.Engine CREATE TYPE userrole AS ENUM ('ADMIN', 'ANALYST', 'AUDITOR', 'VIEWER')
+backend-1  | 2025-12-24 13:14:12,353 INFO sqlalchemy.engine.Engine [no key 0.00008s] {}
+backend-1  | 2025-12-24 13:14:12,355 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_type.typname 
+backend-1  | FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+backend-1  | WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,355 INFO sqlalchemy.engine.Engine [cached since 8.151s ago] {'typname_1': 'doctype', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,356 INFO sqlalchemy.engine.Engine CREATE TYPE doctype AS ENUM ('INVOICE', 'DELIVERY_NOTE', 'CERTIFICATE', 'BATCH_STATEMENT', 'OTHER')
+backend-1  | 2025-12-24 13:14:12,356 INFO sqlalchemy.engine.Engine [no key 0.00008s] {}
+backend-1  | 2025-12-24 13:14:12,357 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_type.typname 
+backend-1  | FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+backend-1  | WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,357 INFO sqlalchemy.engine.Engine [cached since 8.154s ago] {'typname_1': 'extractionstatus', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,358 INFO sqlalchemy.engine.Engine CREATE TYPE extractionstatus AS ENUM ('PENDING', 'PROPOSED', 'VALIDATED', 'REJECTED')
+backend-1  | 2025-12-24 13:14:12,358 INFO sqlalchemy.engine.Engine [no key 0.00006s] {}
+backend-1  | 2025-12-24 13:14:12,358 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_type.typname 
+backend-1  | FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+backend-1  | WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,359 INFO sqlalchemy.engine.Engine [cached since 8.155s ago] {'typname_1': 'deliverystatus', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,360 INFO sqlalchemy.engine.Engine CREATE TYPE deliverystatus AS ENUM ('PROPOSED', 'VALIDATED')
+backend-1  | 2025-12-24 13:14:12,360 INFO sqlalchemy.engine.Engine [no key 0.00008s] {}
+backend-1  | 2025-12-24 13:14:12,361 INFO sqlalchemy.engine.Engine SELECT pg_catalog.pg_type.typname 
+backend-1  | FROM pg_catalog.pg_type JOIN pg_catalog.pg_namespace ON pg_catalog.pg_namespace.oid = pg_catalog.pg_type.typnamespace 
+backend-1  | WHERE pg_catalog.pg_type.typname = %(typname_1)s AND pg_catalog.pg_type_is_visible(pg_catalog.pg_type.oid) AND pg_catalog.pg_namespace.nspname != %(nspname_1)s
+backend-1  | 2025-12-24 13:14:12,361 INFO sqlalchemy.engine.Engine [cached since 8.157s ago] {'typname_1': 'checkseverity', 'nspname_1': 'pg_catalog'}
+backend-1  | 2025-12-24 13:14:12,361 INFO sqlalchemy.engine.Engine CREATE TYPE checkseverity AS ENUM ('INFO', 'WARN', 'FAIL')
+backend-1  | 2025-12-24 13:14:12,361 INFO sqlalchemy.engine.Engine [no key 0.00006s] {}
+backend-1  | 2025-12-24 13:14:12,363 INFO sqlalchemy.engine.Engine 
+backend-1  | CREATE TABLE org (
+backend-1  | 	id UUID NOT NULL, 
+backend-1  | 	name VARCHAR NOT NULL, 
+backend-1  | 	created_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, 
+backend-1  | 	PRIMARY KEY (id)
+backend-1  | )
+backend-1  | 
+backend-1  | 
+backend-1  | 2025-12-24 13:14:12,363 INFO sqlalchemy.engine.Engine [no key 0.00009s] {}
+backend-1  | 2025-12-24 13:14:12,371 INFO sqlalchemy.engine.Engine 
+backend-1  | CREATE TABLE unionairport (
+backend-1  | 	id UUID NOT NULL, 
+backend-1  | 	code VARCHAR NOT NULL, 
+backend-1  | 	name VARCHAR NOT NULL, 
+backend-1  | 	country_code VARCHAR NOT NULL, 
+backend-1  | 	PRIMARY KEY (id), 
+backend-1  | 	UNIQUE (code)
+backend-1  | )
+backend-1  | 
+backend-1  | 
+backend-1  | 2025-12-24 13:14:12,371 INFO sqlalchemy.engine.Engine [no key 0.00012s] {}
+backend-1  | 2025-12-24 13:14:12,381 INFO sqlalchemy.engine.Engine 
+backend-1  | CREATE TABLE "user" (
+backend-1  | 	id UUID NOT NULL, 
+backend-1  | 	org_id UUID NOT NULL, 
+backend-1  | 	email VARCHAR NOT NULL, 
+backend-1  | 	full_name VARCHAR NOT NULL, 
+backend-1  | 	role userrole NOT NULL, 
+backend-1  | 	created_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, 
+backend-1  | 	PRIMARY KEY (id), 
+backend-1  | 	FOREIGN KEY(org_id) REFERENCES org (id), 
+backend-1  | 	UNIQUE (email)
+backend-1  | )
+backend-1  | 
+backend-1  | 
+backend-1  | 2025-12-24 13:14:12,381 INFO sqlalchemy.engine.Engine [no key 0.00011s] {}
+backend-1  | 2025-12-24 13:14:12,387 INFO sqlalchemy.engine.Engine 
+backend-1  | CREATE TABLE counterparty (
+backend-1  | 	id UUID NOT NULL, 
+backend-1  | 	org_id UUID NOT NULL, 
+backend-1  | 	name VARCHAR NOT NULL, 
+backend-1  | 	type VARCHAR NOT NULL, 
+backend-1  | 	PRIMARY KEY (id), 
+backend-1  | 	FOREIGN KEY(org_id) REFERENCES org (id)
+backend-1  | )
+backend-1  | 
+backend-1  | 
+backend-1  | 2025-12-24 13:14:12,387 INFO sqlalchemy.engine.Engine [no key 0.00010s] {}
+backend-1  | 2025-12-24 13:14:12,391 INFO sqlalchemy.engine.Engine 
+backend-1  | CREATE TABLE reportingperiod (
+backend-1  | 	id UUID NOT NULL, 
+backend-1  | 	org_id UUID NOT NULL, 
+backend-1  | 	name VARCHAR NOT NULL, 
+backend-1  | 	start_date DATE NOT NULL, 
+backend-1  | 	end_date DATE NOT NULL, 
+backend-1  | 	is_locked BOOLEAN NOT NULL, 
+backend-1  | 	PRIMARY KEY (id), 
+backend-1  | 	FOREIGN KEY(org_id) REFERENCES org (id)
+backend-1  | )
+backend-1  | 
+backend-1  | 
+backend-1  | 2025-12-24 13:14:12,391 INFO sqlalchemy.engine.Engine [no key 0.00007s] {}
+backend-1  | 2025-12-24 13:14:12,396 INFO sqlalchemy.engine.Engine 
+backend-1  | CREATE TABLE doc (
+backend-1  | 	id UUID NOT NULL, 
+backend-1  | 	org_id UUID NOT NULL, 
+backend-1  | 	filename VARCHAR NOT NULL, 
+backend-1  | 	file_path VARCHAR NOT NULL, 
+backend-1  | 	file_hash VARCHAR NOT NULL, 
+backend-1  | 	uploaded_by UUID NOT NULL, 
+backend-1  | 	uploaded_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, 
+backend-1  | 	airport_id UUID, 
+backend-1  | 	supplier_id UUID, 
+backend-1  | 	reporting_period_id UUID, 
+backend-1  | 	doc_type doctype NOT NULL, 
+backend-1  | 	status extractionstatus NOT NULL, 
+backend-1  | 	PRIMARY KEY (id), 
+backend-1  | 	FOREIGN KEY(org_id) REFERENCES org (id), 
+backend-1  | 	FOREIGN KEY(uploaded_by) REFERENCES "user" (id), 
+backend-1  | 	FOREIGN KEY(airport_id) REFERENCES unionairport (id), 
+backend-1  | 	FOREIGN KEY(supplier_id) REFERENCES counterparty (id), 
+backend-1  | 	FOREIGN KEY(reporting_period_id) REFERENCES reportingperiod (id)
+backend-1  | )
+backend-1  | 
+backend-1  | 
+backend-1  | 2025-12-24 13:14:12,396 INFO sqlalchemy.engine.Engine [no key 0.00011s] {}
+backend-1  | 2025-12-24 13:14:12,401 INFO sqlalchemy.engine.Engine CREATE INDEX ix_doc_file_hash ON doc (file_hash)
+backend-1  | 2025-12-24 13:14:12,402 INFO sqlalchemy.engine.Engine [no key 0.00010s] {}
+backend-1  | 2025-12-24 13:14:12,404 INFO sqlalchemy.engine.Engine 
+backend-1  | CREATE TABLE fueldelivery (
+backend-1  | 	id UUID NOT NULL, 
+backend-1  | 	org_id UUID NOT NULL, 
+backend-1  | 	reporting_period_id UUID NOT NULL, 
+backend-1  | 	status deliverystatus NOT NULL, 
+backend-1  | 	delivery_date DATE NOT NULL, 
+backend-1  | 	airport_id UUID NOT NULL, 
+backend-1  | 	supplier_id UUID NOT NULL, 
+backend-1  | 	fuel_type VARCHAR NOT NULL, 
+backend-1  | 	total_volume_liters FLOAT NOT NULL, 
+backend-1  | 	saf_volume_liters FLOAT NOT NULL, 
+backend-1  | 	synthetic_volume_liters FLOAT NOT NULL, 
+backend-1  | 	source_doc_ids JSON NOT NULL, 
+backend-1  | 	batch_id VARCHAR, 
+backend-1  | 	created_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, 
+backend-1  | 	PRIMARY KEY (id), 
+backend-1  | 	FOREIGN KEY(org_id) REFERENCES org (id), 
+backend-1  | 	FOREIGN KEY(reporting_period_id) REFERENCES reportingperiod (id), 
+backend-1  | 	FOREIGN KEY(airport_id) REFERENCES unionairport (id), 
+backend-1  | 	FOREIGN KEY(supplier_id) REFERENCES counterparty (id)
+backend-1  | )
+backend-1  | 
+backend-1  | 
+backend-1  | 2025-12-24 13:14:12,404 INFO sqlalchemy.engine.Engine [no key 0.00008s] {}
+backend-1  | 2025-12-24 13:14:12,409 INFO sqlalchemy.engine.Engine 
+backend-1  | CREATE TABLE compliancerun (
+backend-1  | 	id UUID NOT NULL, 
+backend-1  | 	reporting_period_id UUID NOT NULL, 
+backend-1  | 	run_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, 
+backend-1  | 	run_by UUID NOT NULL, 
+backend-1  | 	status VARCHAR NOT NULL, 
+backend-1  | 	total_volume FLOAT NOT NULL, 
+backend-1  | 	saf_volume FLOAT NOT NULL, 
+backend-1  | 	synthetic_volume FLOAT NOT NULL, 
+backend-1  | 	saf_share FLOAT NOT NULL, 
+backend-1  | 	synthetic_share FLOAT NOT NULL, 
+backend-1  | 	PRIMARY KEY (id), 
+backend-1  | 	FOREIGN KEY(reporting_period_id) REFERENCES reportingperiod (id), 
+backend-1  | 	FOREIGN KEY(run_by) REFERENCES "user" (id)
+backend-1  | )
+backend-1  | 
+backend-1  | 
+backend-1  | 2025-12-24 13:14:12,409 INFO sqlalchemy.engine.Engine [no key 0.00009s] {}
+backend-1  | 2025-12-24 13:14:12,413 INFO sqlalchemy.engine.Engine 
+backend-1  | CREATE TABLE exceptionticket (
+backend-1  | 	id UUID NOT NULL, 
+backend-1  | 	org_id UUID NOT NULL, 
+backend-1  | 	reporting_period_id UUID NOT NULL, 
+backend-1  | 	category VARCHAR NOT NULL, 
+backend-1  | 	title VARCHAR NOT NULL, 
+backend-1  | 	description VARCHAR NOT NULL, 
+backend-1  | 	status VARCHAR NOT NULL, 
+backend-1  | 	assigned_to UUID, 
+backend-1  | 	evidence_doc_ids JSON NOT NULL, 
+backend-1  | 	created_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, 
+backend-1  | 	PRIMARY KEY (id), 
+backend-1  | 	FOREIGN KEY(org_id) REFERENCES org (id), 
+backend-1  | 	FOREIGN KEY(reporting_period_id) REFERENCES reportingperiod (id), 
+backend-1  | 	FOREIGN KEY(assigned_to) REFERENCES "user" (id)
+backend-1  | )
+backend-1  | 
+backend-1  | 
+backend-1  | 2025-12-24 13:14:12,413 INFO sqlalchemy.engine.Engine [no key 0.00009s] {}
+backend-1  | 2025-12-24 13:14:12,418 INFO sqlalchemy.engine.Engine 
+backend-1  | CREATE TABLE auditlog (
+backend-1  | 	id UUID NOT NULL, 
+backend-1  | 	org_id UUID NOT NULL, 
+backend-1  | 	user_id UUID NOT NULL, 
+backend-1  | 	action VARCHAR NOT NULL, 
+backend-1  | 	entity_type VARCHAR NOT NULL, 
+backend-1  | 	entity_id VARCHAR NOT NULL, 
+backend-1  | 	details JSON NOT NULL, 
+backend-1  | 	timestamp TIMESTAMP WITHOUT TIME ZONE NOT NULL, 
+backend-1  | 	PRIMARY KEY (id), 
+backend-1  | 	FOREIGN KEY(org_id) REFERENCES org (id), 
+backend-1  | 	FOREIGN KEY(user_id) REFERENCES "user" (id)
+backend-1  | )
+backend-1  | 
+backend-1  | 
+backend-1  | 2025-12-24 13:14:12,418 INFO sqlalchemy.engine.Engine [no key 0.00010s] {}
+backend-1  | 2025-12-24 13:14:12,422 INFO sqlalchemy.engine.Engine 
+backend-1  | CREATE TABLE docextraction (
+backend-1  | 	id UUID NOT NULL, 
+backend-1  | 	doc_id UUID NOT NULL, 
+backend-1  | 	version INTEGER NOT NULL, 
+backend-1  | 	status extractionstatus NOT NULL, 
+backend-1  | 	confidence_score FLOAT NOT NULL, 
+backend-1  | 	extracted_data JSON NOT NULL, 
+backend-1  | 	evidence_spans JSON NOT NULL, 
+backend-1  | 	created_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, 
+backend-1  | 	validated_by UUID, 
+backend-1  | 	PRIMARY KEY (id), 
+backend-1  | 	FOREIGN KEY(doc_id) REFERENCES doc (id), 
+backend-1  | 	FOREIGN KEY(validated_by) REFERENCES "user" (id)
+backend-1  | )
+backend-1  | 
+backend-1  | 
+backend-1  | 2025-12-24 13:14:12,422 INFO sqlalchemy.engine.Engine [no key 0.00012s] {}
+backend-1  | 2025-12-24 13:14:12,426 INFO sqlalchemy.engine.Engine 
+backend-1  | CREATE TABLE safcertificate (
+backend-1  | 	id UUID NOT NULL, 
+backend-1  | 	org_id UUID NOT NULL, 
+backend-1  | 	certificate_identifier VARCHAR NOT NULL, 
+backend-1  | 	scheme VARCHAR NOT NULL, 
+backend-1  | 	batch_id VARCHAR NOT NULL, 
+backend-1  | 	volume_liters FLOAT NOT NULL, 
+backend-1  | 	ghg_reduction_percent FLOAT NOT NULL, 
+backend-1  | 	feedstock VARCHAR NOT NULL, 
+backend-1  | 	issue_date DATE NOT NULL, 
+backend-1  | 	expiry_date DATE NOT NULL, 
+backend-1  | 	doc_id UUID NOT NULL, 
+backend-1  | 	created_at TIMESTAMP WITHOUT TIME ZONE NOT NULL, 
+backend-1  | 	PRIMARY KEY (id), 
+backend-1  | 	FOREIGN KEY(org_id) REFERENCES org (id), 
+backend-1  | 	FOREIGN KEY(doc_id) REFERENCES doc (id)
+backend-1  | )
+backend-1  | 
+backend-1  | 
+backend-1  | 2025-12-24 13:14:12,426 INFO sqlalchemy.engine.Engine [no key 0.00010s] {}
+backend-1  | 2025-12-24 13:14:12,431 INFO sqlalchemy.engine.Engine 
+backend-1  | CREATE TABLE compliancecheck (
+backend-1  | 	id UUID NOT NULL, 
+backend-1  | 	run_id UUID NOT NULL, 
+backend-1  | 	check_code VARCHAR NOT NULL, 
+backend-1  | 	severity checkseverity NOT NULL, 
+backend-1  | 	result VARCHAR NOT NULL, 
+backend-1  | 	message VARCHAR NOT NULL, 
+backend-1  | 	evidence_links JSON NOT NULL, 
+backend-1  | 	PRIMARY KEY (id), 
+backend-1  | 	FOREIGN KEY(run_id) REFERENCES compliancerun (id)
+backend-1  | )
+backend-1  | 
+backend-1  | 
+backend-1  | 2025-12-24 13:14:12,431 INFO sqlalchemy.engine.Engine [no key 0.00010s] {}
+backend-1  | 2025-12-24 13:14:12,434 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | Postgres tables dropped and recreated.
+backend-1  | Seeding baseline data...
+backend-1  | 2025-12-24 13:14:12,464 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 13:14:12,466 INFO sqlalchemy.engine.Engine INSERT INTO org (id, name, created_at) VALUES (%(id)s::UUID, %(name)s, %(created_at)s)
+backend-1  | 2025-12-24 13:14:12,466 INFO sqlalchemy.engine.Engine [generated in 0.00018s] {'id': UUID('e172fe9b-eb5d-4140-b489-766896f3cb9a'), 'name': 'SkyNet Airlines', 'created_at': datetime.datetime(2025, 12, 24, 13, 14, 12, 463405)}
+backend-1  | Org created: e172fe9b-eb5d-4140-b489-766896f3cb9a
+backend-1  | 2025-12-24 13:14:12,469 INFO sqlalchemy.engine.Engine INSERT INTO "user" (id, org_id, email, full_name, role, created_at) VALUES (%(id)s::UUID, %(org_id)s::UUID, %(email)s, %(full_name)s, %(role)s, %(created_at)s)
+backend-1  | 2025-12-24 13:14:12,469 INFO sqlalchemy.engine.Engine [generated in 0.00018s] {'id': UUID('00000000-0000-0000-0000-000000000001'), 'org_id': UUID('e172fe9b-eb5d-4140-b489-766896f3cb9a'), 'email': 'demo@example.com', 'full_name': 'Demo User', 'role': 'ANALYST', 'created_at': datetime.datetime(2025, 12, 24, 13, 14, 12, 469124)}
+backend-1  | User created: 00000000-0000-0000-0000-000000000001
+backend-1  | 2025-12-24 13:14:12,471 INFO sqlalchemy.engine.Engine INSERT INTO unionairport (id, code, name, country_code) VALUES (%(id)s::UUID, %(code)s, %(name)s, %(country_code)s)
+backend-1  | 2025-12-24 13:14:12,471 INFO sqlalchemy.engine.Engine [generated in 0.00010s] {'id': UUID('17745ecd-fe79-46cd-93ea-baa9978feec2'), 'code': 'LHR', 'name': 'London Heathrow', 'country_code': 'GB'}
+backend-1  | Airport created: 17745ecd-fe79-46cd-93ea-baa9978feec2
+backend-1  | 2025-12-24 13:14:12,473 INFO sqlalchemy.engine.Engine INSERT INTO counterparty (id, org_id, name, type) VALUES (%(id)s::UUID, %(org_id)s::UUID, %(name)s, %(type)s)
+backend-1  | 2025-12-24 13:14:12,473 INFO sqlalchemy.engine.Engine [generated in 0.00010s] {'id': UUID('05c50b61-6007-4931-92db-4ced601a02bd'), 'org_id': UUID('e172fe9b-eb5d-4140-b489-766896f3cb9a'), 'name': 'SAF Fuel Solutions', 'type': 'SUPPLIER'}
+backend-1  | Supplier created: 05c50b61-6007-4931-92db-4ced601a02bd
+backend-1  | 2025-12-24 13:14:12,474 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | COMMIT SUCCESSFUL
+backend-1  | Cleared contents of /app/uploads
+backend-1  | Cleared contents of /app/audit_packs
+backend-1  | INFO:     127.0.0.1:38954 - "POST /api/v1/admin/reset-db HTTP/1.1" 200 OK
+backend-1  | INFO:     127.0.0.1:38964 - "GET /health HTTP/1.1" 200 OK
+backend-1  | 2025-12-24 13:14:12,513 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 13:14:12,515 INFO sqlalchemy.engine.Engine SELECT org.id, org.name, org.created_at 
+backend-1  | FROM org
+backend-1  | 2025-12-24 13:14:12,515 INFO sqlalchemy.engine.Engine [generated in 0.00014s] {}
+backend-1  | 2025-12-24 13:14:12,517 INFO sqlalchemy.engine.Engine INSERT INTO reportingperiod (id, org_id, name, start_date, end_date, is_locked) VALUES (%(id)s::UUID, %(org_id)s::UUID, %(name)s, %(start_date)s, %(end_date)s, %(is_locked)s)
+backend-1  | 2025-12-24 13:14:12,517 INFO sqlalchemy.engine.Engine [generated in 0.00014s] {'id': UUID('893443f7-e4f3-4209-8782-8f4e9c55e48e'), 'org_id': UUID('e172fe9b-eb5d-4140-b489-766896f3cb9a'), 'name': '2024-Q3', 'start_date': datetime.date(2024, 7, 1), 'end_date': datetime.date(2024, 9, 30), 'is_locked': False}
+backend-1  | 2025-12-24 13:14:12,518 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | 2025-12-24 13:14:12,520 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 13:14:12,521 INFO sqlalchemy.engine.Engine SELECT reportingperiod.id, reportingperiod.org_id, reportingperiod.name, reportingperiod.start_date, reportingperiod.end_date, reportingperiod.is_locked 
+backend-1  | FROM reportingperiod 
+backend-1  | WHERE reportingperiod.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 13:14:12,521 INFO sqlalchemy.engine.Engine [generated in 0.00015s] {'pk_1': UUID('893443f7-e4f3-4209-8782-8f4e9c55e48e')}
+backend-1  | Created reporting period: 2024-Q3 (ID: 893443f7-e4f3-4209-8782-8f4e9c55e48e) for org: e172fe9b-eb5d-4140-b489-766896f3cb9a
+backend-1  | INFO:     127.0.0.1:38970 - "POST /api/v1/compliance/periods HTTP/1.1" 200 OK
+backend-1  | 2025-12-24 13:14:12,522 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | 2025-12-24 13:14:12,532 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 13:14:12,534 INFO sqlalchemy.engine.Engine SELECT doc.id, doc.org_id, doc.filename, doc.file_path, doc.file_hash, doc.uploaded_by, doc.uploaded_at, doc.airport_id, doc.supplier_id, doc.reporting_period_id, doc.doc_type, doc.status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.file_hash = %(file_hash_1)s
+backend-1  | 2025-12-24 13:14:12,534 INFO sqlalchemy.engine.Engine [generated in 0.00014s] {'file_hash_1': '5056aaed5d816ae7bb39de4e157c33928d06f364faa3697114c3471753e8ce19'}
+backend-1  | 2025-12-24 13:14:12,536 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | INFO:     127.0.0.1:38974 - "POST /api/v1/docs/upload?period_id=893443f7-e4f3-4209-8782-8f4e9c55e48e&airport_id=17745ecd-fe79-46cd-93ea-baa9978feec2&supplier_id=05c50b61-6007-4931-92db-4ced601a02bd HTTP/1.1" 500 Internal Server Error
+backend-1  | ERROR:    Exception in ASGI application
+backend-1  | Traceback (most recent call last):
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/uvicorn/protocols/http/httptools_impl.py", line 416, in run_asgi
+backend-1  |     result = await app(  # type: ignore[func-returns-value]
+backend-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |         self.scope, self.receive, self.send
+backend-1  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |     )
+backend-1  |     ^
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+backend-1  |     return await self.app(scope, receive, send)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/applications.py", line 1135, in __call__
+backend-1  |     await super().__call__(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/applications.py", line 107, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/middleware/errors.py", line 186, in __call__
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/middleware/errors.py", line 164, in __call__
+backend-1  |     await self.app(scope, receive, _send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/middleware/cors.py", line 85, in __call__
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+backend-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/routing.py", line 716, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/routing.py", line 736, in app
+backend-1  |     await route.handle(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/routing.py", line 290, in handle
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 119, in app
+backend-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 105, in app
+backend-1  |     response = await f(request)
+backend-1  |                ^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 426, in app
+backend-1  |     raw_response = await run_endpoint_function(
+backend-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |     ...<3 lines>...
+backend-1  |     )
+backend-1  |     ^
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 312, in run_endpoint_function
+backend-1  |     return await dependant.call(**values)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/app/app/api/docs.py", line 154, in upload_doc
+backend-1  |     if not user:
+backend-1  |            ^^^^
+backend-1  | UnboundLocalError: cannot access local variable 'user' where it is not associated with a value
+backend-1  | 2025-12-24 13:14:12,551 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 13:14:12,551 INFO sqlalchemy.engine.Engine SELECT doc.id, doc.org_id, doc.filename, doc.file_path, doc.file_hash, doc.uploaded_by, doc.uploaded_at, doc.airport_id, doc.supplier_id, doc.reporting_period_id, doc.doc_type, doc.status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.file_hash = %(file_hash_1)s
+backend-1  | 2025-12-24 13:14:12,551 INFO sqlalchemy.engine.Engine [cached since 0.01782s ago] {'file_hash_1': '3292fe6d458dd43c19a3c54c3508c172ff124ec7a9114c760be3fd894ab626e3'}
+backend-1  | 2025-12-24 13:14:12,552 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | INFO:     127.0.0.1:38976 - "POST /api/v1/docs/upload?period_id=893443f7-e4f3-4209-8782-8f4e9c55e48e&airport_id=17745ecd-fe79-46cd-93ea-baa9978feec2&supplier_id=05c50b61-6007-4931-92db-4ced601a02bd HTTP/1.1" 500 Internal Server Error
+backend-1  | ERROR:    Exception in ASGI application
+backend-1  | Traceback (most recent call last):
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/uvicorn/protocols/http/httptools_impl.py", line 416, in run_asgi
+backend-1  |     result = await app(  # type: ignore[func-returns-value]
+backend-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |         self.scope, self.receive, self.send
+backend-1  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |     )
+backend-1  |     ^
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+backend-1  |     return await self.app(scope, receive, send)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/applications.py", line 1135, in __call__
+backend-1  |     await super().__call__(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/applications.py", line 107, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/middleware/errors.py", line 186, in __call__
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/middleware/errors.py", line 164, in __call__
+backend-1  |     await self.app(scope, receive, _send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/middleware/cors.py", line 85, in __call__
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+backend-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/routing.py", line 716, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/routing.py", line 736, in app
+backend-1  |     await route.handle(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/routing.py", line 290, in handle
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 119, in app
+backend-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 105, in app
+backend-1  |     response = await f(request)
+backend-1  |                ^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 426, in app
+backend-1  |     raw_response = await run_endpoint_function(
+backend-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |     ...<3 lines>...
+backend-1  |     )
+backend-1  |     ^
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 312, in run_endpoint_function
+backend-1  |     return await dependant.call(**values)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/app/app/api/docs.py", line 154, in upload_doc
+backend-1  |     if not user:
+backend-1  |            ^^^^
+backend-1  | UnboundLocalError: cannot access local variable 'user' where it is not associated with a value
+backend-1  | 2025-12-24 13:14:12,559 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 13:14:12,559 INFO sqlalchemy.engine.Engine SELECT doc.id, doc.org_id, doc.filename, doc.file_path, doc.file_hash, doc.uploaded_by, doc.uploaded_at, doc.airport_id, doc.supplier_id, doc.reporting_period_id, doc.doc_type, doc.status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.file_hash = %(file_hash_1)s
+backend-1  | 2025-12-24 13:14:12,560 INFO sqlalchemy.engine.Engine [cached since 0.02604s ago] {'file_hash_1': 'a283e6e84aa8efa5fa8475907fd2acb43ffc450f595135362d1e6ddc7ab2a320'}
+backend-1  | 2025-12-24 13:14:12,561 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | INFO:     127.0.0.1:38986 - "POST /api/v1/docs/upload?period_id=893443f7-e4f3-4209-8782-8f4e9c55e48e&airport_id=17745ecd-fe79-46cd-93ea-baa9978feec2&supplier_id=05c50b61-6007-4931-92db-4ced601a02bd HTTP/1.1" 500 Internal Server Error
+backend-1  | ERROR:    Exception in ASGI application
+backend-1  | Traceback (most recent call last):
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/uvicorn/protocols/http/httptools_impl.py", line 416, in run_asgi
+backend-1  |     result = await app(  # type: ignore[func-returns-value]
+backend-1  |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |         self.scope, self.receive, self.send
+backend-1  |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |     )
+backend-1  |     ^
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+backend-1  |     return await self.app(scope, receive, send)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/applications.py", line 1135, in __call__
+backend-1  |     await super().__call__(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/applications.py", line 107, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/middleware/errors.py", line 186, in __call__
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/middleware/errors.py", line 164, in __call__
+backend-1  |     await self.app(scope, receive, _send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/middleware/cors.py", line 85, in __call__
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+backend-1  |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/routing.py", line 716, in __call__
+backend-1  |     await self.middleware_stack(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/routing.py", line 736, in app
+backend-1  |     await route.handle(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/routing.py", line 290, in handle
+backend-1  |     await self.app(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 119, in app
+backend-1  |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+backend-1  |     raise exc
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+backend-1  |     await app(scope, receive, sender)
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 105, in app
+backend-1  |     response = await f(request)
+backend-1  |                ^^^^^^^^^^^^^^^^
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 426, in app
+backend-1  |     raw_response = await run_endpoint_function(
+backend-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |     ...<3 lines>...
+backend-1  |     )
+backend-1  |     ^
+backend-1  |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 312, in run_endpoint_function
+backend-1  |     return await dependant.call(**values)
+backend-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend-1  |   File "/app/app/api/docs.py", line 154, in upload_doc
+backend-1  |     if not user:
+backend-1  |            ^^^^
+backend-1  | UnboundLocalError: cannot access local variable 'user' where it is not associated with a value
+backend-1  | 2025-12-24 13:14:12,567 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 13:14:12,568 INFO sqlalchemy.engine.Engine SELECT reportingperiod.id AS reportingperiod_id, reportingperiod.org_id AS reportingperiod_org_id, reportingperiod.name AS reportingperiod_name, reportingperiod.start_date AS reportingperiod_start_date, reportingperiod.end_date AS reportingperiod_end_date, reportingperiod.is_locked AS reportingperiod_is_locked 
+backend-1  | FROM reportingperiod 
+backend-1  | WHERE reportingperiod.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 13:14:12,568 INFO sqlalchemy.engine.Engine [generated in 0.00010s] {'pk_1': UUID('893443f7-e4f3-4209-8782-8f4e9c55e48e')}
+backend-1  | 2025-12-24 13:14:12,570 INFO sqlalchemy.engine.Engine SELECT doc.id, doc.org_id, doc.filename, doc.file_path, doc.file_hash, doc.uploaded_by, doc.uploaded_at, doc.airport_id, doc.supplier_id, doc.reporting_period_id, doc.doc_type, doc.status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.status = %(status_1)s AND (doc.reporting_period_id = %(reporting_period_id_1)s::UUID OR doc.reporting_period_id IS NULL)
+backend-1  | 2025-12-24 13:14:12,570 INFO sqlalchemy.engine.Engine [generated in 0.00014s] {'status_1': 'VALIDATED', 'reporting_period_id_1': UUID('893443f7-e4f3-4209-8782-8f4e9c55e48e')}
+backend-1  | 2025-12-24 13:14:12,574 INFO sqlalchemy.engine.Engine SELECT fueldelivery.id, fueldelivery.org_id, fueldelivery.reporting_period_id, fueldelivery.status, fueldelivery.delivery_date, fueldelivery.airport_id, fueldelivery.supplier_id, fueldelivery.fuel_type, fueldelivery.total_volume_liters, fueldelivery.saf_volume_liters, fueldelivery.synthetic_volume_liters, fueldelivery.source_doc_ids, fueldelivery.batch_id, fueldelivery.created_at 
+backend-1  | FROM fueldelivery 
+backend-1  | WHERE fueldelivery.reporting_period_id = %(reporting_period_id_1)s::UUID
+backend-1  | 2025-12-24 13:14:12,575 INFO sqlalchemy.engine.Engine [generated in 0.00018s] {'reporting_period_id_1': UUID('893443f7-e4f3-4209-8782-8f4e9c55e48e')}
+backend-1  | 2025-12-24 13:14:12,578 INFO sqlalchemy.engine.Engine DELETE FROM fueldelivery WHERE fueldelivery.reporting_period_id = %(reporting_period_id_1)s::UUID
+backend-1  | 2025-12-24 13:14:12,578 INFO sqlalchemy.engine.Engine [generated in 0.00014s] {'reporting_period_id_1': UUID('893443f7-e4f3-4209-8782-8f4e9c55e48e')}
+backend-1  | 2025-12-24 13:14:12,579 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | INFO:     127.0.0.1:38994 - "POST /api/v1/deliveries/reconcile?period_id=893443f7-e4f3-4209-8782-8f4e9c55e48e HTTP/1.1" 200 OK
+backend-1  | 2025-12-24 13:14:12,582 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 13:14:12,583 INFO sqlalchemy.engine.Engine SELECT reportingperiod.id AS reportingperiod_id, reportingperiod.org_id AS reportingperiod_org_id, reportingperiod.name AS reportingperiod_name, reportingperiod.start_date AS reportingperiod_start_date, reportingperiod.end_date AS reportingperiod_end_date, reportingperiod.is_locked AS reportingperiod_is_locked 
+backend-1  | FROM reportingperiod 
+backend-1  | WHERE reportingperiod.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 13:14:12,583 INFO sqlalchemy.engine.Engine [cached since 0.01485s ago] {'pk_1': UUID('893443f7-e4f3-4209-8782-8f4e9c55e48e')}
+backend-1  | 2025-12-24 13:14:12,584 INFO sqlalchemy.engine.Engine SELECT fueldelivery.id, fueldelivery.org_id, fueldelivery.reporting_period_id, fueldelivery.status, fueldelivery.delivery_date, fueldelivery.airport_id, fueldelivery.supplier_id, fueldelivery.fuel_type, fueldelivery.total_volume_liters, fueldelivery.saf_volume_liters, fueldelivery.synthetic_volume_liters, fueldelivery.source_doc_ids, fueldelivery.batch_id, fueldelivery.created_at 
+backend-1  | FROM fueldelivery 
+backend-1  | WHERE fueldelivery.reporting_period_id = %(reporting_period_id_1)s::UUID
+backend-1  | 2025-12-24 13:14:12,584 INFO sqlalchemy.engine.Engine [cached since 0.00973s ago] {'reporting_period_id_1': UUID('893443f7-e4f3-4209-8782-8f4e9c55e48e')}
+backend-1  | 2025-12-24 13:14:12,586 INFO sqlalchemy.engine.Engine INSERT INTO compliancerun (id, reporting_period_id, run_at, run_by, status, total_volume, saf_volume, synthetic_volume, saf_share, synthetic_share) VALUES (%(id)s::UUID, %(reporting_period_id)s::UUID, %(run_at)s, %(run_by)s::UUID, %(status)s, %(total_volume)s, %(saf_volume)s, %(synthetic_volume)s, %(saf_share)s, %(synthetic_share)s)
+backend-1  | 2025-12-24 13:14:12,586 INFO sqlalchemy.engine.Engine [generated in 0.00016s] {'id': UUID('817dc751-9099-41c7-bdd7-72d1adfb99a8'), 'reporting_period_id': UUID('893443f7-e4f3-4209-8782-8f4e9c55e48e'), 'run_at': datetime.datetime(2025, 12, 24, 13, 14, 12, 585443, tzinfo=datetime.timezone.utc), 'run_by': UUID('00000000-0000-0000-0000-000000000001'), 'status': 'fail', 'total_volume': 0, 'saf_volume': 0, 'synthetic_volume': 0, 'saf_share': 0.0, 'synthetic_share': 0.0}
+backend-1  | 2025-12-24 13:14:12,588 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | 2025-12-24 13:14:12,590 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 13:14:12,590 INFO sqlalchemy.engine.Engine SELECT compliancerun.id, compliancerun.reporting_period_id, compliancerun.run_at, compliancerun.run_by, compliancerun.status, compliancerun.total_volume, compliancerun.saf_volume, compliancerun.synthetic_volume, compliancerun.saf_share, compliancerun.synthetic_share 
+backend-1  | FROM compliancerun 
+backend-1  | WHERE compliancerun.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 13:14:12,590 INFO sqlalchemy.engine.Engine [generated in 0.00012s] {'pk_1': UUID('817dc751-9099-41c7-bdd7-72d1adfb99a8')}
+backend-1  | 2025-12-24 13:14:12,592 INFO sqlalchemy.engine.Engine INSERT INTO compliancecheck (id, run_id, check_code, severity, result, message, evidence_links) VALUES (%(id__0)s::UUID, %(run_id__0)s::UUID, %(check_code__0)s, %(severity__0)s, %(result__0)s, %(message__0)s, %(evidence_links__0)s::JSON), (%(id__1)s: ... 159 characters truncated ... UID, %(check_code__2)s, %(severity__2)s, %(result__2)s, %(message__2)s, %(evidence_links__2)s::JSON)
+backend-1  | 2025-12-24 13:14:12,593 INFO sqlalchemy.engine.Engine [generated in 0.00015s (insertmanyvalues) 1/1 (unordered)] {'id__0': UUID('dc070293-8da4-4aa7-b946-6d5449e75ab1'), 'message__0': 'All deliveries have traceable document lineage.', 'result__0': 'pass', 'evidence_links__0': '[]', 'check_code__0': 'C1', 'severity__0': 'FAIL', 'run_id__0': UUID('817dc751-9099-41c7-bdd7-72d1adfb99a8'), 'id__1': UUID('8b32b94e-7a65-4f59-9bbc-4d0b154eb6fe'), 'message__1': 'SAF Share 0.00% is below target 2.00%.', 'result__1': 'fail', 'evidence_links__1': '[]', 'check_code__1': 'C2', 'severity__1': 'WARN', 'run_id__1': UUID('817dc751-9099-41c7-bdd7-72d1adfb99a8'), 'id__2': UUID('37459d68-ac4c-4ce6-bb37-3957731ce513'), 'message__2': 'All deliveries have valid volumes.', 'result__2': 'pass', 'evidence_links__2': '[]', 'check_code__2': 'C3', 'severity__2': 'FAIL', 'run_id__2': UUID('817dc751-9099-41c7-bdd7-72d1adfb99a8')}
+backend-1  | 2025-12-24 13:14:12,594 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | 2025-12-24 13:14:12,595 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 13:14:12,596 INFO sqlalchemy.engine.Engine SELECT compliancerun.id AS compliancerun_id, compliancerun.reporting_period_id AS compliancerun_reporting_period_id, compliancerun.run_at AS compliancerun_run_at, compliancerun.run_by AS compliancerun_run_by, compliancerun.status AS compliancerun_status, compliancerun.total_volume AS compliancerun_total_volume, compliancerun.saf_volume AS compliancerun_saf_volume, compliancerun.synthetic_volume AS compliancerun_synthetic_volume, compliancerun.saf_share AS compliancerun_saf_share, compliancerun.synthetic_share AS compliancerun_synthetic_share 
+backend-1  | FROM compliancerun 
+backend-1  | WHERE compliancerun.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 13:14:12,596 INFO sqlalchemy.engine.Engine [generated in 0.00010s] {'pk_1': UUID('817dc751-9099-41c7-bdd7-72d1adfb99a8')}
+backend-1  | INFO:     127.0.0.1:39010 - "POST /api/v1/compliance/runs?period_id=893443f7-e4f3-4209-8782-8f4e9c55e48e&user_id=00000000-0000-0000-0000-000000000001 HTTP/1.1" 200 OK
+backend-1  | 2025-12-24 13:14:12,598 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | 2025-12-24 13:14:12,602 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 13:14:12,602 INFO sqlalchemy.engine.Engine SELECT compliancecheck.id, compliancecheck.run_id, compliancecheck.check_code, compliancecheck.severity, compliancecheck.result, compliancecheck.message, compliancecheck.evidence_links 
+backend-1  | FROM compliancecheck 
+backend-1  | WHERE compliancecheck.run_id = %(run_id_1)s::UUID
+backend-1  | 2025-12-24 13:14:12,602 INFO sqlalchemy.engine.Engine [generated in 0.00011s] {'run_id_1': UUID('817dc751-9099-41c7-bdd7-72d1adfb99a8')}
+backend-1  | 2025-12-24 13:14:12,604 INFO sqlalchemy.engine.Engine SELECT compliancerun.id AS compliancerun_id, compliancerun.reporting_period_id AS compliancerun_reporting_period_id, compliancerun.run_at AS compliancerun_run_at, compliancerun.run_by AS compliancerun_run_by, compliancerun.status AS compliancerun_status, compliancerun.total_volume AS compliancerun_total_volume, compliancerun.saf_volume AS compliancerun_saf_volume, compliancerun.synthetic_volume AS compliancerun_synthetic_volume, compliancerun.saf_share AS compliancerun_saf_share, compliancerun.synthetic_share AS compliancerun_synthetic_share 
+backend-1  | FROM compliancerun 
+backend-1  | WHERE compliancerun.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 13:14:12,604 INFO sqlalchemy.engine.Engine [generated in 0.00010s] {'pk_1': UUID('817dc751-9099-41c7-bdd7-72d1adfb99a8')}
+backend-1  | 2025-12-24 13:14:12,605 INFO sqlalchemy.engine.Engine SELECT fueldelivery.id, fueldelivery.org_id, fueldelivery.reporting_period_id, fueldelivery.status, fueldelivery.delivery_date, fueldelivery.airport_id, fueldelivery.supplier_id, fueldelivery.fuel_type, fueldelivery.total_volume_liters, fueldelivery.saf_volume_liters, fueldelivery.synthetic_volume_liters, fueldelivery.source_doc_ids, fueldelivery.batch_id, fueldelivery.created_at 
+backend-1  | FROM fueldelivery 
+backend-1  | WHERE fueldelivery.reporting_period_id = %(reporting_period_id_1)s::UUID
+backend-1  | 2025-12-24 13:14:12,605 INFO sqlalchemy.engine.Engine [cached since 0.0307s ago] {'reporting_period_id_1': UUID('893443f7-e4f3-4209-8782-8f4e9c55e48e')}
+backend-1  | 2025-12-24 13:14:12,606 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | INFO:     127.0.0.1:39016 - "POST /api/v1/export/audit-pack?run_id=817dc751-9099-41c7-bdd7-72d1adfb99a8&user_id=00000000-0000-0000-0000-000000000001 HTTP/1.1" 409 Conflict
+backend-1  | INFO:     127.0.0.1:50352 - "GET /health HTTP/1.1" 200 OK

@@ -1,0 +1,12 @@
+{
+  "scenario": "a",
+  "run_id": "2aacac79-40ec-40f8-bf72-fb7ddc5000a8",
+  "export_result": {
+    "allowed": true,
+    "blockers": [],
+    "downloadUrl": "/app/audit_packs/audit_pack_2aacac79-40ec-40f8-bf72-fb7ddc5000a8.pdf",
+    "evidenceIndexUrl": "/app/audit_packs/evidence_index_2aacac79-40ec-40f8-bf72-fb7ddc5000a8.json",
+    "generated_at": null
+  },
+  "timestamp": "20251226T165256"
+}

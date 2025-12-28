@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RefuelEU SAF Audit Pack</title>
+    <style>
+        body { font-family: sans-serif; font-size: 12px; color: #333; }
+        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        h2 { color: #2980b9; margin-top: 20px; }
+        .metadata { background: #ecf0f1; padding: 10px; margin-bottom: 20px; border-radius: 5px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th, td { border: 1px solid #bdc3c7; padding: 8px; text-align: left; }
+        th { background: #34495e; color: white; }
+        .pass { color: green; font-weight: bold; }
+        .fail { color: red; font-weight: bold; }
+        .warn { color: orange; font-weight: bold; }
+        .section { margin-bottom: 30px; page-break-inside: avoid; }
+        .page-break { page-break-before: always; }
+    </style>
+</head>
+<body>
+    <h1>RefuelEU SAF Compliance Audit Pack</h1>
+    
+    <div class="metadata">
+        <p><strong>Reporting Period:</strong> {{ period.name }} ({{ period.start_date }} to {{ period.end_date }})</p>
+        <p><strong>Org ID:</strong> {{ period.org_id }}</p>
+        <p><strong>Run ID:</strong> {{ run.id }}</p>
+        <p><strong>Date Generated:</strong> {{ generated_at }}</p>
+        <p><strong>Overall Status:</strong> <span class="{{ run.status }}">{{ run.status|upper }}</span></p>
+    </div>
+
+    <div class="section">
+        <h2>Executive Summary</h2>
+        <table>
+            <tr><th>Metric</th><th>Value</th></tr>
+            <tr><td>Total Fuel Volume</td><td>{{ run.total_volume }} L</td></tr>
+            <tr><td>SAF Volume</td><td>{{ run.saf_volume }} L</td></tr>
+            <tr><td>SAF Share</td><td>{{ "%.2f"|format(run.saf_share * 100) }}%</td></tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>Compliance Checks</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Check Code</th>
+                    <th>Result</th>
+                    <th>Message</th>
+                    <th>Evidence Links (Delivery IDs)</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for check in checks %}
+                <tr>
+                    <td>{{ check.check_code }}</td>
+                    <td class="{{ check.result }}">{{ check.result|upper }}</td>
+                    <td>{{ check.message }}</td>
+                    <td>
+                        {% if check.evidence_links %}
+                            {{ check.evidence_links|join(", ") }}
+                        {% else %}
+                            -
+                        {% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    
+    <div class="page-break"></div>
+
+    <div class="section">
+        <h2>Evidence Index (Deliveries)</h2>
+        <p>Traceability of validated deliveries to source documents.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Delivery ID</th>
+                    <th>Date</th>
+                    <th>Volume (L)</th>
+                    <th>SAF (L)</th>
+                    <th>Source Docs</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for d_id, d_data in evidence_index.deliveries.items() %}
+                <tr>
+                    <td>{{ d_id }}</td>
+                    <td>{{ d_data.delivery_date }}</td>
+                    <td>{{ d_data.volume }}</td>
+                    <td>{{ d_data.saf }}</td>
+                    <td>
+                        <ul>
+                        {% for doc in d_data.docs %}
+                            <li>{{ doc.filename }} (ID: {{ doc.id }})</li>
+                        {% endfor %}
+                        </ul>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

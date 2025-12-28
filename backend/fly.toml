@@ -1,0 +1,31 @@
+# fly.toml configuration for RefuelEU SAF OS Backend
+
+app = "refueleu-saf-backend"
+primary_region = "ams"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  PORT = "8000"
+  STORAGE_TYPE = "local"
+  MOCK_AI = "1"
+  # Replace with your actual frontend URL on Vercel
+  CORS_ORIGINS = "https://refueleu-saf.vercel.app"
+
+[[mounts]]
+  source = "refueleu_data"
+  destination = "/app/data"
+
+[http_service]
+  internal_port = 8000
+  force_https = true
+  auto_stop_machines = true
+  auto_start_machines = true
+  min_machines_running = 0
+  processes = ["app"]
+
+[[vm]]
+  memory = "1gb"
+  cpu_kind = "shared"
+  cpus = 1

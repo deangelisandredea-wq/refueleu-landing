@@ -1,0 +1,43 @@
+{
+  "checks": [
+    {
+      "code": "C1",
+      "result": "pass",
+      "evidence_links": []
+    },
+    {
+      "code": "C2",
+      "result": "pass",
+      "evidence_links": []
+    },
+    {
+      "code": "C3",
+      "result": "pass",
+      "evidence_links": []
+    }
+  ],
+  "deliveries": {
+    "5b0a8123-08a6-45d8-9827-afcbf1014c12": {
+      "delivery_date": "2023-01-01",
+      "volume": 50000.0,
+      "saf": 15000.0,
+      "docs": [
+        {
+          "id": "f4df187e-f259-4ad2-9a5b-d3cc2a111458",
+          "filename": "invoice_a.pdf",
+          "hash": "5056aaed5d816ae7bb39de4e157c33928d06f364faa3697114c3471753e8ce19"
+        },
+        {
+          "id": "1024a476-c33a-4cdc-94e4-b2cb26809769",
+          "filename": "saf_cert_a.pdf",
+          "hash": "3292fe6d458dd43c19a3c54c3508c172ff124ec7a9114c760be3fd894ab626e3"
+        },
+        {
+          "id": "a8fab8ab-f71a-4aa0-bf48-5feaf433af25",
+          "filename": "uplift_a.csv",
+          "hash": "a283e6e84aa8efa5fa8475907fd2acb43ffc450f595135362d1e6ddc7ab2a320"
+        }
+      ]
+    }
+  }
+}

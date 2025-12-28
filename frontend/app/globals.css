@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  --accent: #3b82f6;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom Table Polish */
+.saf-table-container {
+  @apply overflow-hidden rounded-xl border border-white/10 bg-white/5;
+}
+
+.saf-table {
+  @apply w-full text-left text-sm whitespace-nowrap;
+}
+
+.saf-table thead {
+  @apply border-b border-white/10 bg-white/5 text-white/60 uppercase text-[10px] font-bold tracking-wider;
+}
+
+.saf-table th {
+  @apply px-6 py-3;
+}
+
+.saf-table td {
+  @apply px-6 py-4;
+}
+
+.saf-table tr {
+  @apply transition-colors duration-200;
+}
+
+.saf-table tbody tr:hover {
+  @apply bg-white/5;
+}
+
+/* Status Badges */
+.saf-badge {
+  @apply inline-flex items-center rounded-full border px-2 py-0.5 text-[10px] font-bold uppercase tracking-tight;
+}

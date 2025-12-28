@@ -1,0 +1,27 @@
+# Backend Requirements
+# Install: pip install -r requirements.txt
+
+# Web Framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+
+# Database
+sqlmodel>=0.0.22
+psycopg2-binary>=2.9.9
+sqlalchemy>=2.0.0
+
+# File Processing
+pypdf>=5.0.0
+python-multipart>=0.0.12
+
+# AI (optional - set MOCK_AI=1 to disable)
+openai>=1.50.0
+pydantic-ai>=0.0.16
+
+# Utilities
+python-dotenv>=1.0.0
+
+# PDF Generation
+reportlab>=4.0.0
+jinja2>=3.1.0
+weasyprint>=63.0

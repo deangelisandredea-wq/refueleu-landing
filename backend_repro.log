@@ -1,0 +1,200 @@
+backend-1  | FROM doc 
+backend-1  | WHERE doc.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,583 INFO sqlalchemy.engine.Engine [cached since 0.06067s ago] {'pk_1': UUID('bad9a03b-613f-4ad6-a45e-0ce815d9999b')}
+backend-1  | 2025-12-24 17:13:34,583 INFO sqlalchemy.engine.Engine SELECT docextraction.id AS docextraction_id, docextraction.doc_id AS docextraction_doc_id, docextraction.version AS docextraction_version, docextraction.status AS docextraction_status, docextraction.confidence_score AS docextraction_confidence_score, docextraction.extracted_data AS docextraction_extracted_data, docextraction.evidence_spans AS docextraction_evidence_spans, docextraction.created_at AS docextraction_created_at, docextraction.validated_by AS docextraction_validated_by 
+backend-1  | FROM docextraction 
+backend-1  | WHERE %(param_1)s::UUID = docextraction.doc_id
+backend-1  | 2025-12-24 17:13:34,583 INFO sqlalchemy.engine.Engine [cached since 0.006897s ago] {'param_1': UUID('bad9a03b-613f-4ad6-a45e-0ce815d9999b')}
+backend-1  | INFO:     127.0.0.1:39758 - "POST /api/v1/docs/bad9a03b-613f-4ad6-a45e-0ce815d9999b/validate HTTP/1.1" 200 OK
+backend-1  | 2025-12-24 17:13:34,584 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | 2025-12-24 17:13:34,586 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 17:13:34,586 INFO sqlalchemy.engine.Engine SELECT doc.id AS doc_id, doc.org_id AS doc_org_id, doc.filename AS doc_filename, doc.file_path AS doc_file_path, doc.file_hash AS doc_file_hash, doc.uploaded_by AS doc_uploaded_by, doc.uploaded_at AS doc_uploaded_at, doc.airport_id AS doc_airport_id, doc.supplier_id AS doc_supplier_id, doc.reporting_period_id AS doc_reporting_period_id, doc.doc_type AS doc_doc_type, doc.status AS doc_status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,586 INFO sqlalchemy.engine.Engine [cached since 0.01631s ago] {'pk_1': UUID('6edbb008-631a-4f9c-89ac-3dbdd7911f85')}
+backend-1  | 2025-12-24 17:13:34,587 INFO sqlalchemy.engine.Engine UPDATE doc SET status=%(status)s WHERE doc.id = %(doc_id)s::UUID
+backend-1  | 2025-12-24 17:13:34,587 INFO sqlalchemy.engine.Engine [cached since 0.01591s ago] {'status': 'VALIDATED', 'doc_id': UUID('6edbb008-631a-4f9c-89ac-3dbdd7911f85')}
+backend-1  | 2025-12-24 17:13:34,587 INFO sqlalchemy.engine.Engine SELECT docextraction.id, docextraction.doc_id, docextraction.version, docextraction.status, docextraction.confidence_score, docextraction.extracted_data, docextraction.evidence_spans, docextraction.created_at, docextraction.validated_by 
+backend-1  | FROM docextraction 
+backend-1  | WHERE docextraction.doc_id = %(doc_id_1)s::UUID ORDER BY docextraction.version DESC
+backend-1  | 2025-12-24 17:13:34,587 INFO sqlalchemy.engine.Engine [cached since 0.01537s ago] {'doc_id_1': UUID('6edbb008-631a-4f9c-89ac-3dbdd7911f85')}
+backend-1  | 2025-12-24 17:13:34,588 INFO sqlalchemy.engine.Engine UPDATE docextraction SET status=%(status)s WHERE docextraction.id = %(docextraction_id)s::UUID
+backend-1  | 2025-12-24 17:13:34,588 INFO sqlalchemy.engine.Engine [cached since 0.01423s ago] {'status': 'VALIDATED', 'docextraction_id': UUID('38da8d68-5409-4acf-bbfd-c6c847260707')}
+backend-1  | 2025-12-24 17:13:34,588 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | 2025-12-24 17:13:34,589 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 17:13:34,589 INFO sqlalchemy.engine.Engine SELECT doc.id, doc.org_id, doc.filename, doc.file_path, doc.file_hash, doc.uploaded_by, doc.uploaded_at, doc.airport_id, doc.supplier_id, doc.reporting_period_id, doc.doc_type, doc.status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,589 INFO sqlalchemy.engine.Engine [cached since 0.06715s ago] {'pk_1': UUID('6edbb008-631a-4f9c-89ac-3dbdd7911f85')}
+backend-1  | 2025-12-24 17:13:34,590 INFO sqlalchemy.engine.Engine SELECT docextraction.id AS docextraction_id, docextraction.doc_id AS docextraction_doc_id, docextraction.version AS docextraction_version, docextraction.status AS docextraction_status, docextraction.confidence_score AS docextraction_confidence_score, docextraction.extracted_data AS docextraction_extracted_data, docextraction.evidence_spans AS docextraction_evidence_spans, docextraction.created_at AS docextraction_created_at, docextraction.validated_by AS docextraction_validated_by 
+backend-1  | FROM docextraction 
+backend-1  | WHERE %(param_1)s::UUID = docextraction.doc_id
+backend-1  | 2025-12-24 17:13:34,590 INFO sqlalchemy.engine.Engine [cached since 0.01355s ago] {'param_1': UUID('6edbb008-631a-4f9c-89ac-3dbdd7911f85')}
+backend-1  | INFO:     127.0.0.1:39774 - "POST /api/v1/docs/6edbb008-631a-4f9c-89ac-3dbdd7911f85/validate HTTP/1.1" 200 OK
+backend-1  | 2025-12-24 17:13:34,591 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | 2025-12-24 17:13:34,593 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 17:13:34,594 INFO sqlalchemy.engine.Engine SELECT reportingperiod.id AS reportingperiod_id, reportingperiod.org_id AS reportingperiod_org_id, reportingperiod.name AS reportingperiod_name, reportingperiod.start_date AS reportingperiod_start_date, reportingperiod.end_date AS reportingperiod_end_date, reportingperiod.is_locked AS reportingperiod_is_locked 
+backend-1  | FROM reportingperiod 
+backend-1  | WHERE reportingperiod.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,594 INFO sqlalchemy.engine.Engine [generated in 0.00007s] {'pk_1': UUID('c48c9bcd-5e90-4239-979f-bcbd0401ffce')}
+backend-1  | 2025-12-24 17:13:34,595 INFO sqlalchemy.engine.Engine SELECT doc.id, doc.org_id, doc.filename, doc.file_path, doc.file_hash, doc.uploaded_by, doc.uploaded_at, doc.airport_id, doc.supplier_id, doc.reporting_period_id, doc.doc_type, doc.status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.status = %(status_1)s AND (doc.reporting_period_id = %(reporting_period_id_1)s::UUID OR doc.reporting_period_id IS NULL)
+backend-1  | 2025-12-24 17:13:34,595 INFO sqlalchemy.engine.Engine [generated in 0.00008s] {'status_1': 'VALIDATED', 'reporting_period_id_1': UUID('c48c9bcd-5e90-4239-979f-bcbd0401ffce')}
+backend-1  | 2025-12-24 17:13:34,596 INFO sqlalchemy.engine.Engine SELECT docextraction.id, docextraction.doc_id, docextraction.version, docextraction.status, docextraction.confidence_score, docextraction.extracted_data, docextraction.evidence_spans, docextraction.created_at, docextraction.validated_by 
+backend-1  | FROM docextraction 
+backend-1  | WHERE docextraction.doc_id = %(doc_id_1)s::UUID ORDER BY docextraction.version DESC
+backend-1  | 2025-12-24 17:13:34,596 INFO sqlalchemy.engine.Engine [cached since 0.02412s ago] {'doc_id_1': UUID('fb7dd671-dce0-405e-9c17-f2d740996f8e')}
+backend-1  | 2025-12-24 17:13:34,597 INFO sqlalchemy.engine.Engine SELECT docextraction.id, docextraction.doc_id, docextraction.version, docextraction.status, docextraction.confidence_score, docextraction.extracted_data, docextraction.evidence_spans, docextraction.created_at, docextraction.validated_by 
+backend-1  | FROM docextraction 
+backend-1  | WHERE docextraction.doc_id = %(doc_id_1)s::UUID ORDER BY docextraction.version DESC
+backend-1  | 2025-12-24 17:13:34,597 INFO sqlalchemy.engine.Engine [cached since 0.02457s ago] {'doc_id_1': UUID('bad9a03b-613f-4ad6-a45e-0ce815d9999b')}
+backend-1  | 2025-12-24 17:13:34,597 INFO sqlalchemy.engine.Engine SELECT docextraction.id, docextraction.doc_id, docextraction.version, docextraction.status, docextraction.confidence_score, docextraction.extracted_data, docextraction.evidence_spans, docextraction.created_at, docextraction.validated_by 
+backend-1  | FROM docextraction 
+backend-1  | WHERE docextraction.doc_id = %(doc_id_1)s::UUID ORDER BY docextraction.version DESC
+backend-1  | 2025-12-24 17:13:34,597 INFO sqlalchemy.engine.Engine [cached since 0.02501s ago] {'doc_id_1': UUID('6edbb008-631a-4f9c-89ac-3dbdd7911f85')}
+backend-1  | 2025-12-24 17:13:34,598 INFO sqlalchemy.engine.Engine SELECT fueldelivery.id, fueldelivery.org_id, fueldelivery.reporting_period_id, fueldelivery.status, fueldelivery.delivery_date, fueldelivery.airport_id, fueldelivery.supplier_id, fueldelivery.fuel_type, fueldelivery.total_volume_liters, fueldelivery.saf_volume_liters, fueldelivery.synthetic_volume_liters, fueldelivery.source_doc_ids, fueldelivery.batch_id, fueldelivery.created_at 
+backend-1  | FROM fueldelivery 
+backend-1  | WHERE fueldelivery.reporting_period_id = %(reporting_period_id_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,599 INFO sqlalchemy.engine.Engine [generated in 0.00011s] {'reporting_period_id_1': UUID('c48c9bcd-5e90-4239-979f-bcbd0401ffce')}
+backend-1  | 2025-12-24 17:13:34,601 INFO sqlalchemy.engine.Engine DELETE FROM fueldelivery WHERE fueldelivery.reporting_period_id = %(reporting_period_id_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,601 INFO sqlalchemy.engine.Engine [generated in 0.00010s] {'reporting_period_id_1': UUID('c48c9bcd-5e90-4239-979f-bcbd0401ffce')}
+backend-1  | 2025-12-24 17:13:34,601 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | 2025-12-24 17:13:34,602 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 17:13:34,602 INFO sqlalchemy.engine.Engine SELECT reportingperiod.id AS reportingperiod_id, reportingperiod.org_id AS reportingperiod_org_id, reportingperiod.name AS reportingperiod_name, reportingperiod.start_date AS reportingperiod_start_date, reportingperiod.end_date AS reportingperiod_end_date, reportingperiod.is_locked AS reportingperiod_is_locked 
+backend-1  | FROM reportingperiod 
+backend-1  | WHERE reportingperiod.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,602 INFO sqlalchemy.engine.Engine [generated in 0.00006s] {'pk_1': UUID('c48c9bcd-5e90-4239-979f-bcbd0401ffce')}
+backend-1  | 2025-12-24 17:13:34,603 INFO sqlalchemy.engine.Engine SELECT unionairport.id, unionairport.code, unionairport.name, unionairport.country_code 
+backend-1  | FROM unionairport 
+backend-1  | WHERE unionairport.code = %(code_1)s
+backend-1  | 2025-12-24 17:13:34,603 INFO sqlalchemy.engine.Engine [generated in 0.00007s] {'code_1': 'LHR'}
+backend-1  | 2025-12-24 17:13:34,604 INFO sqlalchemy.engine.Engine SELECT counterparty.id, counterparty.org_id, counterparty.name, counterparty.type 
+backend-1  | FROM counterparty 
+backend-1  | WHERE counterparty.name = %(name_1)s
+backend-1  | 2025-12-24 17:13:34,604 INFO sqlalchemy.engine.Engine [generated in 0.00007s] {'name_1': 'Demo Supplier'}
+backend-1  | 2025-12-24 17:13:34,604 INFO sqlalchemy.engine.Engine SELECT counterparty.id, counterparty.org_id, counterparty.name, counterparty.type 
+backend-1  | FROM counterparty
+backend-1  | 2025-12-24 17:13:34,604 INFO sqlalchemy.engine.Engine [generated in 0.00006s] {}
+backend-1  | 2025-12-24 17:13:34,606 INFO sqlalchemy.engine.Engine INSERT INTO fueldelivery (id, org_id, reporting_period_id, status, delivery_date, airport_id, supplier_id, fuel_type, total_volume_liters, saf_volume_liters, synthetic_volume_liters, source_doc_ids, batch_id, created_at) VALUES (%(id)s::UUID, %(org_id)s::UUID, %(reporting_period_id)s::UUID, %(status)s, %(delivery_date)s, %(airport_id)s::UUID, %(supplier_id)s::UUID, %(fuel_type)s, %(total_volume_liters)s, %(saf_volume_liters)s, %(synthetic_volume_liters)s, %(source_doc_ids)s::JSON, %(batch_id)s, %(created_at)s)
+backend-1  | 2025-12-24 17:13:34,606 INFO sqlalchemy.engine.Engine [generated in 0.00014s] {'id': UUID('e2e45f10-3456-43bd-8999-55d24e1b6586'), 'org_id': UUID('e172fe9b-eb5d-4140-b489-766896f3cb9a'), 'reporting_period_id': UUID('c48c9bcd-5e90-4239-979f-bcbd0401ffce'), 'status': 'PROPOSED', 'delivery_date': datetime.date(2023, 1, 1), 'airport_id': UUID('17745ecd-fe79-46cd-93ea-baa9978feec2'), 'supplier_id': UUID('05c50b61-6007-4931-92db-4ced601a02bd'), 'fuel_type': 'Jet A-1', 'total_volume_liters': 50000.0, 'saf_volume_liters': 15000.0, 'synthetic_volume_liters': 0.0, 'source_doc_ids': '["fb7dd671-dce0-405e-9c17-f2d740996f8e", "bad9a03b-613f-4ad6-a45e-0ce815d9999b", "6edbb008-631a-4f9c-89ac-3dbdd7911f85"]', 'batch_id': 'BATCH-B-99', 'created_at': datetime.datetime(2025, 12, 24, 17, 13, 34, 605377)}
+backend-1  | 2025-12-24 17:13:34,607 INFO sqlalchemy.engine.Engine SELECT doc.id AS doc_id, doc.org_id AS doc_org_id, doc.filename AS doc_filename, doc.file_path AS doc_file_path, doc.file_hash AS doc_file_hash, doc.uploaded_by AS doc_uploaded_by, doc.uploaded_at AS doc_uploaded_at, doc.airport_id AS doc_airport_id, doc.supplier_id AS doc_supplier_id, doc.reporting_period_id AS doc_reporting_period_id, doc.doc_type AS doc_doc_type, doc.status AS doc_status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,607 INFO sqlalchemy.engine.Engine [generated in 0.00007s] {'pk_1': UUID('fb7dd671-dce0-405e-9c17-f2d740996f8e')}
+backend-1  | 2025-12-24 17:13:34,608 INFO sqlalchemy.engine.Engine SELECT doc.id AS doc_id, doc.org_id AS doc_org_id, doc.filename AS doc_filename, doc.file_path AS doc_file_path, doc.file_hash AS doc_file_hash, doc.uploaded_by AS doc_uploaded_by, doc.uploaded_at AS doc_uploaded_at, doc.airport_id AS doc_airport_id, doc.supplier_id AS doc_supplier_id, doc.reporting_period_id AS doc_reporting_period_id, doc.doc_type AS doc_doc_type, doc.status AS doc_status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,608 INFO sqlalchemy.engine.Engine [cached since 0.0008145s ago] {'pk_1': UUID('bad9a03b-613f-4ad6-a45e-0ce815d9999b')}
+backend-1  | 2025-12-24 17:13:34,609 INFO sqlalchemy.engine.Engine SELECT doc.id AS doc_id, doc.org_id AS doc_org_id, doc.filename AS doc_filename, doc.file_path AS doc_file_path, doc.file_hash AS doc_file_hash, doc.uploaded_by AS doc_uploaded_by, doc.uploaded_at AS doc_uploaded_at, doc.airport_id AS doc_airport_id, doc.supplier_id AS doc_supplier_id, doc.reporting_period_id AS doc_reporting_period_id, doc.doc_type AS doc_doc_type, doc.status AS doc_status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,609 INFO sqlalchemy.engine.Engine [cached since 0.002311s ago] {'pk_1': UUID('6edbb008-631a-4f9c-89ac-3dbdd7911f85')}
+backend-1  | 2025-12-24 17:13:34,610 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | INFO:     127.0.0.1:39776 - "POST /api/v1/deliveries/reconcile?period_id=c48c9bcd-5e90-4239-979f-bcbd0401ffce HTTP/1.1" 200 OK
+backend-1  | 2025-12-24 17:13:34,613 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 17:13:34,613 INFO sqlalchemy.engine.Engine SELECT reportingperiod.id AS reportingperiod_id, reportingperiod.org_id AS reportingperiod_org_id, reportingperiod.name AS reportingperiod_name, reportingperiod.start_date AS reportingperiod_start_date, reportingperiod.end_date AS reportingperiod_end_date, reportingperiod.is_locked AS reportingperiod_is_locked 
+backend-1  | FROM reportingperiod 
+backend-1  | WHERE reportingperiod.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,613 INFO sqlalchemy.engine.Engine [cached since 0.01985s ago] {'pk_1': UUID('c48c9bcd-5e90-4239-979f-bcbd0401ffce')}
+backend-1  | 2025-12-24 17:13:34,614 INFO sqlalchemy.engine.Engine SELECT fueldelivery.id, fueldelivery.org_id, fueldelivery.reporting_period_id, fueldelivery.status, fueldelivery.delivery_date, fueldelivery.airport_id, fueldelivery.supplier_id, fueldelivery.fuel_type, fueldelivery.total_volume_liters, fueldelivery.saf_volume_liters, fueldelivery.synthetic_volume_liters, fueldelivery.source_doc_ids, fueldelivery.batch_id, fueldelivery.created_at 
+backend-1  | FROM fueldelivery 
+backend-1  | WHERE fueldelivery.reporting_period_id = %(reporting_period_id_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,614 INFO sqlalchemy.engine.Engine [cached since 0.01579s ago] {'reporting_period_id_1': UUID('c48c9bcd-5e90-4239-979f-bcbd0401ffce')}
+backend-1  | 2025-12-24 17:13:34,615 INFO sqlalchemy.engine.Engine INSERT INTO compliancerun (id, reporting_period_id, run_at, run_by, status, total_volume, saf_volume, synthetic_volume, saf_share, synthetic_share) VALUES (%(id)s::UUID, %(reporting_period_id)s::UUID, %(run_at)s, %(run_by)s::UUID, %(status)s, %(total_volume)s, %(saf_volume)s, %(synthetic_volume)s, %(saf_share)s, %(synthetic_share)s)
+backend-1  | 2025-12-24 17:13:34,615 INFO sqlalchemy.engine.Engine [generated in 0.00010s] {'id': UUID('a2cb2d84-b8f1-4a74-b069-316565f47fe7'), 'reporting_period_id': UUID('c48c9bcd-5e90-4239-979f-bcbd0401ffce'), 'run_at': datetime.datetime(2025, 12, 24, 17, 13, 34, 615285, tzinfo=datetime.timezone.utc), 'run_by': UUID('00000000-0000-0000-0000-000000000001'), 'status': 'pass', 'total_volume': 50000.0, 'saf_volume': 15000.0, 'synthetic_volume': 0.0, 'saf_share': 0.3, 'synthetic_share': 0.0}
+backend-1  | 2025-12-24 17:13:34,617 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | 2025-12-24 17:13:34,618 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 17:13:34,618 INFO sqlalchemy.engine.Engine SELECT compliancerun.id, compliancerun.reporting_period_id, compliancerun.run_at, compliancerun.run_by, compliancerun.status, compliancerun.total_volume, compliancerun.saf_volume, compliancerun.synthetic_volume, compliancerun.saf_share, compliancerun.synthetic_share 
+backend-1  | FROM compliancerun 
+backend-1  | WHERE compliancerun.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,618 INFO sqlalchemy.engine.Engine [generated in 0.00009s] {'pk_1': UUID('a2cb2d84-b8f1-4a74-b069-316565f47fe7')}
+backend-1  | 2025-12-24 17:13:34,620 INFO sqlalchemy.engine.Engine INSERT INTO compliancecheck (id, run_id, check_code, severity, result, message, evidence_links) VALUES (%(id__0)s::UUID, %(run_id__0)s::UUID, %(check_code__0)s, %(severity__0)s, %(result__0)s, %(message__0)s, %(evidence_links__0)s::JSON), (%(id__1)s: ... 159 characters truncated ... UID, %(check_code__2)s, %(severity__2)s, %(result__2)s, %(message__2)s, %(evidence_links__2)s::JSON)
+backend-1  | 2025-12-24 17:13:34,620 INFO sqlalchemy.engine.Engine [generated in 0.00008s (insertmanyvalues) 1/1 (unordered)] {'run_id__0': UUID('a2cb2d84-b8f1-4a74-b069-316565f47fe7'), 'severity__0': 'FAIL', 'evidence_links__0': '[]', 'result__0': 'pass', 'id__0': UUID('fd89e122-e649-4e08-9923-2a1b779cb391'), 'check_code__0': 'C1', 'message__0': 'All deliveries have traceable document lineage.', 'run_id__1': UUID('a2cb2d84-b8f1-4a74-b069-316565f47fe7'), 'severity__1': 'WARN', 'evidence_links__1': '[]', 'result__1': 'pass', 'id__1': UUID('258c9808-9aa3-48d8-bd72-dc0100eacb7d'), 'check_code__1': 'C2', 'message__1': 'SAF Share 30.00% meets target 2.00%.', 'run_id__2': UUID('a2cb2d84-b8f1-4a74-b069-316565f47fe7'), 'severity__2': 'FAIL', 'evidence_links__2': '[]', 'result__2': 'pass', 'id__2': UUID('858c5cb9-4c4f-4f74-a780-3813f2f95ed8'), 'check_code__2': 'C3', 'message__2': 'All deliveries have valid volumes.'}
+backend-1  | 2025-12-24 17:13:34,621 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | 2025-12-24 17:13:34,622 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 17:13:34,623 INFO sqlalchemy.engine.Engine SELECT compliancerun.id AS compliancerun_id, compliancerun.reporting_period_id AS compliancerun_reporting_period_id, compliancerun.run_at AS compliancerun_run_at, compliancerun.run_by AS compliancerun_run_by, compliancerun.status AS compliancerun_status, compliancerun.total_volume AS compliancerun_total_volume, compliancerun.saf_volume AS compliancerun_saf_volume, compliancerun.synthetic_volume AS compliancerun_synthetic_volume, compliancerun.saf_share AS compliancerun_saf_share, compliancerun.synthetic_share AS compliancerun_synthetic_share 
+backend-1  | FROM compliancerun 
+backend-1  | WHERE compliancerun.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,623 INFO sqlalchemy.engine.Engine [generated in 0.00011s] {'pk_1': UUID('a2cb2d84-b8f1-4a74-b069-316565f47fe7')}
+backend-1  | INFO:     127.0.0.1:39788 - "POST /api/v1/compliance/runs?period_id=c48c9bcd-5e90-4239-979f-bcbd0401ffce&user_id=00000000-0000-0000-0000-000000000001 HTTP/1.1" 200 OK
+backend-1  | 2025-12-24 17:13:34,624 INFO sqlalchemy.engine.Engine ROLLBACK
+backend-1  | 2025-12-24 17:13:34,627 INFO sqlalchemy.engine.Engine BEGIN (implicit)
+backend-1  | 2025-12-24 17:13:34,628 INFO sqlalchemy.engine.Engine SELECT compliancecheck.id, compliancecheck.run_id, compliancecheck.check_code, compliancecheck.severity, compliancecheck.result, compliancecheck.message, compliancecheck.evidence_links 
+backend-1  | FROM compliancecheck 
+backend-1  | WHERE compliancecheck.run_id = %(run_id_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,628 INFO sqlalchemy.engine.Engine [generated in 0.00008s] {'run_id_1': UUID('a2cb2d84-b8f1-4a74-b069-316565f47fe7')}
+backend-1  | 2025-12-24 17:13:34,629 INFO sqlalchemy.engine.Engine SELECT compliancerun.id AS compliancerun_id, compliancerun.reporting_period_id AS compliancerun_reporting_period_id, compliancerun.run_at AS compliancerun_run_at, compliancerun.run_by AS compliancerun_run_by, compliancerun.status AS compliancerun_status, compliancerun.total_volume AS compliancerun_total_volume, compliancerun.saf_volume AS compliancerun_saf_volume, compliancerun.synthetic_volume AS compliancerun_synthetic_volume, compliancerun.saf_share AS compliancerun_saf_share, compliancerun.synthetic_share AS compliancerun_synthetic_share 
+backend-1  | FROM compliancerun 
+backend-1  | WHERE compliancerun.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,629 INFO sqlalchemy.engine.Engine [generated in 0.00010s] {'pk_1': UUID('a2cb2d84-b8f1-4a74-b069-316565f47fe7')}
+backend-1  | 2025-12-24 17:13:34,630 INFO sqlalchemy.engine.Engine SELECT fueldelivery.id, fueldelivery.org_id, fueldelivery.reporting_period_id, fueldelivery.status, fueldelivery.delivery_date, fueldelivery.airport_id, fueldelivery.supplier_id, fueldelivery.fuel_type, fueldelivery.total_volume_liters, fueldelivery.saf_volume_liters, fueldelivery.synthetic_volume_liters, fueldelivery.source_doc_ids, fueldelivery.batch_id, fueldelivery.created_at 
+backend-1  | FROM fueldelivery 
+backend-1  | WHERE fueldelivery.reporting_period_id = %(reporting_period_id_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,630 INFO sqlalchemy.engine.Engine [cached since 0.03156s ago] {'reporting_period_id_1': UUID('c48c9bcd-5e90-4239-979f-bcbd0401ffce')}
+backend-1  | 2025-12-24 17:13:34,630 INFO sqlalchemy.engine.Engine SELECT doc.id AS doc_id, doc.org_id AS doc_org_id, doc.filename AS doc_filename, doc.file_path AS doc_file_path, doc.file_hash AS doc_file_hash, doc.uploaded_by AS doc_uploaded_by, doc.uploaded_at AS doc_uploaded_at, doc.airport_id AS doc_airport_id, doc.supplier_id AS doc_supplier_id, doc.reporting_period_id AS doc_reporting_period_id, doc.doc_type AS doc_doc_type, doc.status AS doc_status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,631 INFO sqlalchemy.engine.Engine [cached since 0.06094s ago] {'pk_1': UUID('fb7dd671-dce0-405e-9c17-f2d740996f8e')}
+backend-1  | 2025-12-24 17:13:34,632 INFO sqlalchemy.engine.Engine SELECT docextraction.id, docextraction.doc_id, docextraction.version, docextraction.status, docextraction.confidence_score, docextraction.extracted_data, docextraction.evidence_spans, docextraction.created_at, docextraction.validated_by 
+backend-1  | FROM docextraction 
+backend-1  | WHERE docextraction.doc_id = %(doc_id_1)s::UUID AND docextraction.status = %(status_1)s
+backend-1  | 2025-12-24 17:13:34,632 INFO sqlalchemy.engine.Engine [generated in 0.00010s] {'doc_id_1': UUID('fb7dd671-dce0-405e-9c17-f2d740996f8e'), 'status_1': 'VALIDATED'}
+backend-1  | 2025-12-24 17:13:34,633 INFO sqlalchemy.engine.Engine SELECT doc.id AS doc_id, doc.org_id AS doc_org_id, doc.filename AS doc_filename, doc.file_path AS doc_file_path, doc.file_hash AS doc_file_hash, doc.uploaded_by AS doc_uploaded_by, doc.uploaded_at AS doc_uploaded_at, doc.airport_id AS doc_airport_id, doc.supplier_id AS doc_supplier_id, doc.reporting_period_id AS doc_reporting_period_id, doc.doc_type AS doc_doc_type, doc.status AS doc_status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,633 INFO sqlalchemy.engine.Engine [cached since 0.06298s ago] {'pk_1': UUID('bad9a03b-613f-4ad6-a45e-0ce815d9999b')}
+backend-1  | 2025-12-24 17:13:34,633 INFO sqlalchemy.engine.Engine SELECT docextraction.id, docextraction.doc_id, docextraction.version, docextraction.status, docextraction.confidence_score, docextraction.extracted_data, docextraction.evidence_spans, docextraction.created_at, docextraction.validated_by 
+backend-1  | FROM docextraction 
+backend-1  | WHERE docextraction.doc_id = %(doc_id_1)s::UUID AND docextraction.status = %(status_1)s
+backend-1  | 2025-12-24 17:13:34,633 INFO sqlalchemy.engine.Engine [cached since 0.001683s ago] {'doc_id_1': UUID('bad9a03b-613f-4ad6-a45e-0ce815d9999b'), 'status_1': 'VALIDATED'}
+backend-1  | 2025-12-24 17:13:34,634 INFO sqlalchemy.engine.Engine SELECT doc.id AS doc_id, doc.org_id AS doc_org_id, doc.filename AS doc_filename, doc.file_path AS doc_file_path, doc.file_hash AS doc_file_hash, doc.uploaded_by AS doc_uploaded_by, doc.uploaded_at AS doc_uploaded_at, doc.airport_id AS doc_airport_id, doc.supplier_id AS doc_supplier_id, doc.reporting_period_id AS doc_reporting_period_id, doc.doc_type AS doc_doc_type, doc.status AS doc_status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,634 INFO sqlalchemy.engine.Engine [cached since 0.0644s ago] {'pk_1': UUID('6edbb008-631a-4f9c-89ac-3dbdd7911f85')}
+backend-1  | 2025-12-24 17:13:34,635 INFO sqlalchemy.engine.Engine SELECT docextraction.id, docextraction.doc_id, docextraction.version, docextraction.status, docextraction.confidence_score, docextraction.extracted_data, docextraction.evidence_spans, docextraction.created_at, docextraction.validated_by 
+backend-1  | FROM docextraction 
+backend-1  | WHERE docextraction.doc_id = %(doc_id_1)s::UUID AND docextraction.status = %(status_1)s
+backend-1  | 2025-12-24 17:13:34,635 INFO sqlalchemy.engine.Engine [cached since 0.002867s ago] {'doc_id_1': UUID('6edbb008-631a-4f9c-89ac-3dbdd7911f85'), 'status_1': 'VALIDATED'}
+backend-1  | 2025-12-24 17:13:34,635 INFO sqlalchemy.engine.Engine SELECT doc.id AS doc_id, doc.org_id AS doc_org_id, doc.filename AS doc_filename, doc.file_path AS doc_file_path, doc.file_hash AS doc_file_hash, doc.uploaded_by AS doc_uploaded_by, doc.uploaded_at AS doc_uploaded_at, doc.airport_id AS doc_airport_id, doc.supplier_id AS doc_supplier_id, doc.reporting_period_id AS doc_reporting_period_id, doc.doc_type AS doc_doc_type, doc.status AS doc_status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,635 INFO sqlalchemy.engine.Engine [cached since 0.06562s ago] {'pk_1': UUID('fb7dd671-dce0-405e-9c17-f2d740996f8e')}
+backend-1  | 2025-12-24 17:13:34,636 INFO sqlalchemy.engine.Engine SELECT doc.id AS doc_id, doc.org_id AS doc_org_id, doc.filename AS doc_filename, doc.file_path AS doc_file_path, doc.file_hash AS doc_file_hash, doc.uploaded_by AS doc_uploaded_by, doc.uploaded_at AS doc_uploaded_at, doc.airport_id AS doc_airport_id, doc.supplier_id AS doc_supplier_id, doc.reporting_period_id AS doc_reporting_period_id, doc.doc_type AS doc_doc_type, doc.status AS doc_status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:34,636 INFO sqlalchemy.engine.Engine [cached since 0.06611s ago] {'pk_1': UUID('bad9a03b-613f-4ad6-a45e-0ce815d9999b')}
+backend-1  | 2025-12-24 17:13:35,386 INFO sqlalchemy.engine.Engine SELECT compliancerun.id AS compliancerun_id, compliancerun.reporting_period_id AS compliancerun_reporting_period_id, compliancerun.run_at AS compliancerun_run_at, compliancerun.run_by AS compliancerun_run_by, compliancerun.status AS compliancerun_status, compliancerun.total_volume AS compliancerun_total_volume, compliancerun.saf_volume AS compliancerun_saf_volume, compliancerun.synthetic_volume AS compliancerun_synthetic_volume, compliancerun.saf_share AS compliancerun_saf_share, compliancerun.synthetic_share AS compliancerun_synthetic_share 
+backend-1  | FROM compliancerun 
+backend-1  | WHERE compliancerun.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:35,386 INFO sqlalchemy.engine.Engine [cached since 0.7571s ago] {'pk_1': UUID('a2cb2d84-b8f1-4a74-b069-316565f47fe7')}
+backend-1  | 2025-12-24 17:13:35,389 INFO sqlalchemy.engine.Engine SELECT compliancecheck.id, compliancecheck.run_id, compliancecheck.check_code, compliancecheck.severity, compliancecheck.result, compliancecheck.message, compliancecheck.evidence_links 
+backend-1  | FROM compliancecheck 
+backend-1  | WHERE compliancecheck.run_id = %(run_id_1)s::UUID
+backend-1  | 2025-12-24 17:13:35,389 INFO sqlalchemy.engine.Engine [cached since 0.7609s ago] {'run_id_1': UUID('a2cb2d84-b8f1-4a74-b069-316565f47fe7')}
+backend-1  | 2025-12-24 17:13:35,391 INFO sqlalchemy.engine.Engine SELECT reportingperiod.id AS reportingperiod_id, reportingperiod.org_id AS reportingperiod_org_id, reportingperiod.name AS reportingperiod_name, reportingperiod.start_date AS reportingperiod_start_date, reportingperiod.end_date AS reportingperiod_end_date, reportingperiod.is_locked AS reportingperiod_is_locked 
+backend-1  | FROM reportingperiod 
+backend-1  | WHERE reportingperiod.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:35,391 INFO sqlalchemy.engine.Engine [cached since 0.7977s ago] {'pk_1': UUID('c48c9bcd-5e90-4239-979f-bcbd0401ffce')}
+backend-1  | 2025-12-24 17:13:35,395 INFO sqlalchemy.engine.Engine SELECT fueldelivery.id, fueldelivery.org_id, fueldelivery.reporting_period_id, fueldelivery.status, fueldelivery.delivery_date, fueldelivery.airport_id, fueldelivery.supplier_id, fueldelivery.fuel_type, fueldelivery.total_volume_liters, fueldelivery.saf_volume_liters, fueldelivery.synthetic_volume_liters, fueldelivery.source_doc_ids, fueldelivery.batch_id, fueldelivery.created_at 
+backend-1  | FROM fueldelivery 
+backend-1  | WHERE fueldelivery.reporting_period_id = %(reporting_period_id_1)s::UUID
+backend-1  | 2025-12-24 17:13:35,395 INFO sqlalchemy.engine.Engine [cached since 0.7965s ago] {'reporting_period_id_1': UUID('c48c9bcd-5e90-4239-979f-bcbd0401ffce')}
+backend-1  | 2025-12-24 17:13:35,398 INFO sqlalchemy.engine.Engine SELECT doc.id AS doc_id, doc.org_id AS doc_org_id, doc.filename AS doc_filename, doc.file_path AS doc_file_path, doc.file_hash AS doc_file_hash, doc.uploaded_by AS doc_uploaded_by, doc.uploaded_at AS doc_uploaded_at, doc.airport_id AS doc_airport_id, doc.supplier_id AS doc_supplier_id, doc.reporting_period_id AS doc_reporting_period_id, doc.doc_type AS doc_doc_type, doc.status AS doc_status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:35,398 INFO sqlalchemy.engine.Engine [cached since 0.828s ago] {'pk_1': UUID('fb7dd671-dce0-405e-9c17-f2d740996f8e')}
+backend-1  | 2025-12-24 17:13:35,399 INFO sqlalchemy.engine.Engine SELECT doc.id AS doc_id, doc.org_id AS doc_org_id, doc.filename AS doc_filename, doc.file_path AS doc_file_path, doc.file_hash AS doc_file_hash, doc.uploaded_by AS doc_uploaded_by, doc.uploaded_at AS doc_uploaded_at, doc.airport_id AS doc_airport_id, doc.supplier_id AS doc_supplier_id, doc.reporting_period_id AS doc_reporting_period_id, doc.doc_type AS doc_doc_type, doc.status AS doc_status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:35,399 INFO sqlalchemy.engine.Engine [cached since 0.829s ago] {'pk_1': UUID('bad9a03b-613f-4ad6-a45e-0ce815d9999b')}
+backend-1  | 2025-12-24 17:13:35,399 INFO sqlalchemy.engine.Engine SELECT doc.id AS doc_id, doc.org_id AS doc_org_id, doc.filename AS doc_filename, doc.file_path AS doc_file_path, doc.file_hash AS doc_file_hash, doc.uploaded_by AS doc_uploaded_by, doc.uploaded_at AS doc_uploaded_at, doc.airport_id AS doc_airport_id, doc.supplier_id AS doc_supplier_id, doc.reporting_period_id AS doc_reporting_period_id, doc.doc_type AS doc_doc_type, doc.status AS doc_status 
+backend-1  | FROM doc 
+backend-1  | WHERE doc.id = %(pk_1)s::UUID
+backend-1  | 2025-12-24 17:13:35,399 INFO sqlalchemy.engine.Engine [cached since 0.8297s ago] {'pk_1': UUID('6edbb008-631a-4f9c-89ac-3dbdd7911f85')}
+backend-1  | 2025-12-24 17:13:35,729 INFO sqlalchemy.engine.Engine INSERT INTO auditlog (id, org_id, user_id, action, entity_type, entity_id, details, timestamp) VALUES (%(id)s::UUID, %(org_id)s::UUID, %(user_id)s::UUID, %(action)s, %(entity_type)s, %(entity_id)s, %(details)s::JSON, %(timestamp)s)
+backend-1  | 2025-12-24 17:13:35,729 INFO sqlalchemy.engine.Engine [generated in 0.00056s] {'id': UUID('b497aec3-0268-4c98-8e08-8e0eac7a0f73'), 'org_id': UUID('e172fe9b-eb5d-4140-b489-766896f3cb9a'), 'user_id': UUID('00000000-0000-0000-0000-000000000001'), 'action': 'export_created', 'entity_type': 'ComplianceRun', 'entity_id': 'a2cb2d84-b8f1-4a74-b069-316565f47fe7', 'details': '{"pdf_path": "audit_packs/audit_pack_a2cb2d84-b8f1-4a74-b069-316565f47fe7.pdf", "qa_passed": true}', 'timestamp': datetime.datetime(2025, 12, 24, 17, 13, 35, 725615)}
+backend-1  | 2025-12-24 17:13:35,735 INFO sqlalchemy.engine.Engine COMMIT
+backend-1  | INFO:     127.0.0.1:39804 - "POST /api/v1/export/audit-pack?run_id=a2cb2d84-b8f1-4a74-b069-316565f47fe7&user_id=00000000-0000-0000-0000-000000000001 HTTP/1.1" 200 OK
+backend-1  | INFO:     127.0.0.1:53004 - "GET /health HTTP/1.1" 200 OK
+backend-1  | INFO:     127.0.0.1:35640 - "GET /health HTTP/1.1" 200 OK
